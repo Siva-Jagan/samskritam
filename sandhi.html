@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fa">
+  <title>Sandhi Practice · Samskritam Study Wiki</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="sandhi.js" defer></script>
+</head>
+<body>
+  <main class="study-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">Samskritam <span>Study Wiki</span></a>
+      <nav class="page-nav" aria-label="Study pages">
+        <a href="sandhi-reference.html">Reference</a>
+        <a class="current" href="sandhi.html" aria-current="page">Practice</a>
+      </nav>
+    </header>
+
+    <section class="study-heading">
+      <a class="back-link" href="index.html">← All study pages</a>
+      <h1>Sandhi practice</h1>
+      <p>Say the answer aloud, then reveal it. Use the arrow keys to move between cards.</p>
+    </section>
+
+    <section class="practice-card" aria-label="Sandhi flashcards">
+      <div class="deck-tabs" role="tablist" aria-label="Practice type">
+        <button id="tab-check" class="deck-tab active" type="button" role="tab" aria-selected="true" aria-controls="practice-panel" data-deck="check">Check a pair</button>
+        <button id="tab-compose" class="deck-tab" type="button" role="tab" aria-selected="false" aria-controls="practice-panel" data-deck="compose" tabindex="-1">Join the words</button>
+      </div>
+
+      <div id="practice-panel" class="practice-panel" role="tabpanel" aria-labelledby="tab-check">
+        <p id="card-count" class="card-count" aria-live="polite"></p>
+        <p id="card-instruction" class="card-instruction"></p>
+        <div id="card-prompt" class="card-prompt sanskrit" lang="sa"></div>
+        <div id="card-answer" class="card-answer" hidden aria-live="polite"></div>
+      </div>
+
+      <div class="practice-controls">
+        <button id="previous-card" type="button">← Previous</button>
+        <button id="show-answer" class="button-primary" type="button">Show answer</button>
+        <button id="next-card" class="button-primary" type="button">Next →</button>
+        <button id="restart-deck" type="button">Restart</button>
+      </div>
+      <p class="keyboard-hint">Space: show answer · ← / →: previous or next card</p>
+      <noscript><p class="note-box">Enable JavaScript to use the flashcards.</p></noscript>
+    </section>
+
+    <footer class="site-footer">
+      <span>Practise the rules on the <a href="sandhi-reference.html">Sandhi reference page</a>.</span>
+      <a href="index.html">Home</a>
+    </footer>
+  </main>
+</body>
+</html>
