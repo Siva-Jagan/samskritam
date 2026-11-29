@@ -1,12 +1,13 @@
 # Samskritam Study Wiki
 
-A lightweight, static study site for Sanskrit Sandhi. It includes a rule reference and interactive flashcards based on the supplied homework document, styled after the linked Samskritam study-card page.
+A lightweight, static study site for Sanskrit grammar. It includes references and interactive Sandhi flashcards based on the supplied homework document, styled after the linked Samskritam study-card page.
 
 ## Pages
 
 - [Home](index.html) — links to the study pages.
-- [Yan & Vriddhi Sandhi](sandhi-reference.html) — rules and worked examples.
+- [Vowel Sandhi](sandhi-reference.html) — Guna, Dīrgha, Yan, Vriddhi, and Savarna Dīrgha rules.
 - [Sandhi Practice](sandhi.html) — flashcards for checking pairs and joining words.
+- [Grammar Reference](grammar-reference.html) — noun cases, verb forms, sentence examples, upasargas, and cvi.
 
 ## Run locally
 
