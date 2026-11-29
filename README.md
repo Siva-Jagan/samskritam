@@ -11,7 +11,19 @@ A lightweight, static study site for Sanskrit grammar. It includes references an
 
 ## Run locally
 
-Open `index.html` in a browser. The site has no build step or external dependencies.
+The site has no build step or external dependencies. To serve it locally:
+
+1. Open a terminal in the repository folder.
+2. Start Python's built-in web server:
+
+   ```powershell
+   python -m http.server 8000
+   ```
+
+3. Open [http://localhost:8000](http://localhost:8000) in your browser.
+4. Press **Ctrl+C** in the terminal to stop the server.
+
+Alternatively, open `index.html` directly in a browser.
 
 ## Practice controls
 
