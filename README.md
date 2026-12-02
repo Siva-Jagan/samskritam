@@ -6,7 +6,8 @@ A lightweight, static study site for Sanskrit grammar. It includes references an
 
 - [Home](index.html) — links to the study pages.
 - [Vowel Sandhi](sandhi-reference.html) — Guna, Dīrgha, Yan, Vriddhi, and Savarna Dīrgha rules.
-- [Sandhi Practice](sandhi.html) — flashcards for checking pairs and joining words.
+- [Sandhi Flashcards](sandhi.html) — review joined forms at your own pace.
+- [Quizzes](quizzes.html) — scored Sandhi and vibhakti multiple-choice quizzes with explanations.
 - [Grammar Reference](grammar-reference.html) — noun cases, verb forms, sentence examples, upasargas, and cvi.
 
 ## Run locally
@@ -32,6 +33,7 @@ Alternatively, open `index.html` directly in a browser.
 - **Restart** returns to the first card in the current deck.
 - **Space** reveals the answer; **← / →** moves between cards.
 - The practice tabs switch between checking example pairs and joining word parts.
+- In [Quizzes](quizzes.html), choose Sandhi or Vibhakti, select one answer per question, and continue to see your score and review any missed answers.
 
 ## Publish with GitHub Pages
 
