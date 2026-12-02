@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fa">
+  <title>Sanskrit Quizzes · Samskritam Study Wiki</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="quizzes.js" defer></script>
+</head>
+<body>
+  <main class="quiz-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">Samskritam <span>Study Wiki</span></a>
+      <nav class="page-nav" aria-label="Study pages">
+        <a href="sandhi-reference.html">Sandhi</a>
+        <a href="grammar-reference.html">Grammar</a>
+        <a class="current" href="quizzes.html" aria-current="page">Quizzes</a>
+      </nav>
+    </header>
+
+    <section class="quiz-intro">
+      <a class="back-link" href="index.html">← All study pages</a>
+      <p class="eyebrow">अभ्यासः · Check your understanding</p>
+      <h1>Quick quizzes</h1>
+      <p>Choose an answer to see an explanation. Finish a set to see your score.</p>
+    </section>
+
+    <section class="quiz-card" aria-label="Sanskrit quizzes">
+      <div class="quiz-tabs" role="tablist" aria-label="Choose a quiz">
+        <button id="tab-sandhi" class="quiz-tab active" type="button" role="tab" aria-selected="true" aria-controls="quiz-panel" data-quiz="sandhi">Sandhi</button>
+        <button id="tab-vibhakti" class="quiz-tab" type="button" role="tab" aria-selected="false" aria-controls="quiz-panel" data-quiz="vibhakti" tabindex="-1">Vibhakti</button>
+      </div>
+
+      <div id="quiz-panel" class="quiz-panel" role="tabpanel" aria-labelledby="tab-sandhi">
+        <div class="quiz-progress-heading">
+          <span id="question-count"></span>
+          <span id="score-count"></span>
+        </div>
+        <div class="quiz-progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span id="progress-value"></span>
+        </div>
+        <div id="question-area">
+          <p id="question-topic" class="eyebrow"></p>
+          <h2 id="question-prompt" class="quiz-question" lang="sa"></h2>
+          <p id="question-instruction" class="quiz-instruction"></p>
+          <div id="answer-options" class="answer-options"></div>
+          <div id="answer-feedback" class="answer-feedback" aria-live="polite" hidden></div>
+        </div>
+        <div id="quiz-results" class="quiz-results" hidden aria-live="polite"></div>
+        <div class="quiz-controls">
+          <button id="restart-quiz" class="quiz-reset" type="button">Restart quiz</button>
+          <button id="next-question" class="button-primary" type="button" disabled>Check an answer</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>Questions are based on the examples in the supplied homework document.</span>
+      <a href="sandhi-reference.html">Review the Sandhi rules</a>
+    </footer>
+  </main>
+</body>
+</html>
