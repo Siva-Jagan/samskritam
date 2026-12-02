@@ -1,40 +1,63 @@
 # Samskritam Study Wiki
 
-A lightweight, static study site for Sanskrit grammar. It includes references and interactive Sandhi flashcards based on the supplied homework document, styled after the linked Samskritam study-card page.
+A lightweight, responsive study site for Sanskrit grammar and Sandhi. It brings together reference material, interactive flashcards, and quizzes based on the supplied study notes. The site uses static HTML, CSS, and JavaScript; it needs no build step, package installation, or external runtime dependencies.
 
-## Pages
+## Study pages
 
-- [Home](index.html) — links to the study pages and practice activities.
-- [Vowel Sandhi](sandhi-reference.html) — Guna, Dīrgha, Yan, Vriddhi, and Savarna Dīrgha rules.
-- [Sandhi Practice](sandhi.html) — flashcards for checking pairs and joining words.
-- [Grammar Reference](grammar-reference.html) — noun cases, verb forms, sentence examples, upasargas, and cvi.
-- [Quizzes](quizzes.html) — scored Sandhi and Vibhakti multiple-choice quizzes with explanations.
+- **Home (`index.html`)** — Main navigation and an overview of the study and practice pages.
+- **Vowel Sandhi reference (`sandhi-reference.html`)** — Explains Yan, Vriddhi, Guna, Dīrgha, and Savarna Dīrgha rules, with sound mappings and worked examples.
+- **Sandhi practice (`sandhi.html`)** — Interactive flashcards with two decks: check whether a Sandhi example is correct, or join word parts. Revealed answers include the correction and rule.
+- **Grammar reference (`grammar-reference.html`)** — Covers noun cases and declensions (including dual forms of गुरु and neuter अस्थि and वस्तु), present and imperative verbs, future ability constructions, upasargas, cvi forms, and example sentences.
+- **Quizzes (`quizzes.html`)** — Sandhi and Vibhakti multiple-choice quizzes. Questions provide explanations and progress feedback; completing a quiz shows a score and review of missed answers.
+
+## Interface and accessibility
+
+- Responsive page layouts for narrow and wide screens, with shared navigation and visual styling.
+- Keyboard support in Sandhi practice: **Space** reveals an answer and **← / →** moves between cards.
+- Quiz and practice tabs support keyboard navigation and communicate interactive updates to assistive technology.
+- Focus indicators, semantic page structure, and language annotations support accessible navigation and Sanskrit text.
+
+## Project files
+
+- `index.html`, `sandhi-reference.html`, `sandhi.html`, `grammar-reference.html`, `quizzes.html` — Static pages.
+- `site.css` — Shared responsive styles.
+- `sandhi.js` — Sandhi flashcard decks and interactions.
+- `quizzes.js` — Quiz questions, scoring, and interactions.
 
 ## Run locally
 
-The site has no build step or external dependencies. To serve it locally:
+The site has no build step or external dependencies. From the repository folder, start Python's built-in web server:
 
-1. Open a terminal in the repository folder.
-2. Start Python's built-in web server:
+```powershell
+python -m http.server 8000
+```
 
-   ```powershell
-   python -m http.server 8000
-   ```
+Open [http://localhost:8000](http://localhost:8000) in a browser. Press **Ctrl+C** in the terminal to stop the server. Alternatively, open `index.html` directly, though some browser configurations work better when the site is served over HTTP.
 
-3. Open [http://localhost:8000](http://localhost:8000) in your browser.
-4. Press **Ctrl+C** in the terminal to stop the server.
+## Push changes to `main`
 
-Alternatively, open `index.html` directly in a browser.
+Review the working tree, stage the intended changes, commit them, and push the current commit to the remote `main` branch:
 
-## Practice controls
+```bash
+git status
+git add -A
+git status
+git commit -m "Describe your changes"
+git push origin HEAD:main
+```
 
-- **Show answer** reveals the current card’s answer and rule.
-- **Previous / Next** moves between cards.
-- **Restart** returns to the first card in the current deck.
-- **Space** reveals the answer; **← / →** moves between cards.
-- The practice tabs switch between checking example pairs and joining word parts.
-- In [Quizzes](quizzes.html), choose Sandhi or Vibhakti, select one answer per question, and continue to see your score and review any missed answers.
+Check the second `git status` output before committing to make sure only the intended files are staged. If the push is rejected because `main` has newer commits, merge the latest `main` into your current branch and retry; do not force-push:
+
+```bash
+git fetch origin
+git merge origin/main
+git push origin HEAD:main
+```
 
 ## Publish with GitHub Pages
 
-In the repository settings, enable GitHub Pages and select the `main` branch with the repository root as the source. The site is made of static HTML, CSS, and JavaScript files, so no build command is needed.
+In the repository settings, enable GitHub Pages and select the `main` branch with the repository root as the source. The site is static, so no build command is needed.
+
+## Study notes
+
+Examples and paradigms are adapted from the supplied homework document. The references normalize some obvious person/number mismatches and inconsistent spellings; follow your course materials for any prescribed variants.
