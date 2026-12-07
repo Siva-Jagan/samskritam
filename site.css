@@ -329,6 +329,23 @@ button {
   margin-top: 40px;
 }
 
+.study-tools-section {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background:
+    linear-gradient(135deg, rgba(68, 109, 91, .045), transparent 55%),
+    rgba(255, 254, 250, .72);
+}
+
+.study-tools-section .section-heading {
+  margin-bottom: 16px;
+}
+
+.study-tools-section .topic-grid {
+  gap: 12px;
+}
+
 .cheatsheet-heading-row {
   display: flex;
   justify-content: space-between;
@@ -374,6 +391,36 @@ button {
   margin: 0 0 18px;
 }
 
+.cheatsheet-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 0 0 18px;
+}
+
+.cheatsheet-stats div {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  min-height: 58px;
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+
+.cheatsheet-stats strong {
+  color: var(--accent-dark);
+  font-family: Georgia, "Nirmala UI", serif;
+  font-size: 24px;
+}
+
+.cheatsheet-stats span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
 .week-jump a {
   display: grid;
   height: 38px;
@@ -405,10 +452,19 @@ button {
   min-height: 210px;
   padding: 22px;
   border: 1px solid var(--line);
-  border-radius: 16px;
-  background: var(--paper);
-  box-shadow: 0 5px 18px rgba(29, 43, 55, .035);
+  border-radius: 18px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, .9), transparent 55%),
+    var(--paper);
+  box-shadow: 0 8px 24px rgba(29, 43, 55, .055);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
   scroll-margin-top: 24px;
+}
+
+.week-card:hover {
+  transform: translateY(-2px);
+  border-color: #d8c2b7;
+  box-shadow: 0 14px 32px rgba(29, 43, 55, .08);
 }
 
 .week-card h2 {
@@ -519,9 +575,10 @@ button {
 
 .source-page {
   overflow: hidden;
-  border: 1px solid #eeeee8;
-  border-radius: 10px;
-  background: #fbfbf7;
+  border: 1px solid #e7e7de;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(29, 43, 55, .035);
 }
 
 .source-page h3 {
@@ -1471,6 +1528,10 @@ button {
 
   .week-jump {
     grid-template-columns: repeat(6, 1fr);
+  }
+
+  .cheatsheet-stats {
+    grid-template-columns: 1fr;
   }
 
   .example-row {
