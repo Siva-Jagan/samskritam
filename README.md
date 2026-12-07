@@ -8,6 +8,7 @@ A lightweight, responsive study site for Sanskrit grammar and Sandhi. It brings 
 - **Vowel Sandhi reference (`sandhi-reference.html`)** — Explains Yan, Vriddhi, Guna, Dīrgha, and Savarna Dīrgha rules, with sound mappings and worked examples.
 - **Sandhi practice (`sandhi.html`)** — Interactive flashcards with two decks: check whether a Sandhi example is correct, or join word parts. Revealed answers include the correction and rule.
 - **Grammar reference (`grammar-reference.html`)** — Covers noun cases and declensions (including dual forms of गुरु and neuter अस्थि and वस्तु), present and imperative verbs, future ability constructions, upasargas, cvi forms, and example sentences.
+- **Week 1–12 cheatsheet (`cheatsheet.html`)** — A compact bilingual revision guide based on the Week 1 through 12 course notes, with a Tamil/English language switch and sections for grammar, verbs, cases, and Sandhi.
 - **Quizzes (`quizzes.html`)** — Sandhi and Vibhakti multiple-choice quizzes. Questions provide explanations and progress feedback; completing a quiz shows a score and review of missed answers.
 
 ## Interface and accessibility
