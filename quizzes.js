@@ -1,4 +1,146 @@
 const questionSets = {
+  final: [
+    {
+      topic: "Imperative · लोट्",
+      prompt: "“हे द्वारपाल! त्वम् अत्र अतिथिम् ___।” Choose the correct form of आङ् + नी.",
+      options: ["आनयत", "आनय", "आनयात्", "आनयाव"],
+      correct: 1,
+      explanation: "The subject is त्वम् in the imperative; the singular लोट् form is आनय."
+    },
+    {
+      topic: "Present tense · लट्",
+      prompt: "“अहं पुस्तकं ___।” Choose the correct form of पठ्.",
+      options: ["पठामि", "पठसि", "पठति", "पठामः"],
+      correct: 0,
+      explanation: "For अहम्, first-person singular of पठ् in लट् is पठामि."
+    },
+    {
+      topic: "Past tense · लङ्",
+      prompt: "“अहं ह्यः मन्दिरम् ___।” Choose the correct form of गम्.",
+      options: ["गच्छामि", "अगच्छाम्", "अगच्छम्", "गच्छिष्यामि"],
+      correct: 2,
+      explanation: "अहम्, ह्यः and लङ् require the first-person singular past form अगच्छम्."
+    },
+    {
+      topic: "Future tense · लृट्",
+      prompt: "“यूयं कुशलाभ्यः उपायनं ___।” Choose the correct form of स्वीकृ.",
+      options: ["स्वीकरिष्यथ", "स्वीकरिष्यतः", "स्वीकरिष्यामः", "स्वीकरिष्यसि"],
+      correct: 0,
+      explanation: "स्वीकृ meaning “accept” uses लृट्; for यूयम्, the form is स्वीकरिष्यथ."
+    },
+    {
+      topic: "Potential · विधिलिङ्",
+      prompt: "Choose the correct potential form: “बालकाः उद्याने ___।”",
+      options: ["क्रीडन्ति", "क्रीडेताम्", "क्रीडेयुः", "क्रीडेम"],
+      correct: 2,
+      explanation: "The plural third-person subject बालकाः takes क्रीडेयुः in विधिलिङ्."
+    },
+    {
+      topic: "Future · dual",
+      prompt: "“युवां बालकाय पुस्तकं ___।” Choose the correct future form of दा.",
+      options: ["दास्यथः", "दास्यथ", "दास्यावः", "दास्यतः"],
+      correct: 0,
+      explanation: "For the dual second person, युवाम्, the लृट् form of दा is दास्यथः."
+    },
+    {
+      topic: "Vibhakti · instrumental",
+      prompt: "“उद्यानपालकौ द्रोणीभ्यां जलम् ___।” Choose the correct verb.",
+      options: ["आनयताम्", "आनयतः", "आनयत", "आनयन्ति"],
+      correct: 0,
+      explanation: "उद्यानपालकौ is dual, and द्रोणीभ्याम् is instrumental dual. The dual imperative verb is आनयताम्."
+    },
+    {
+      topic: "Vibhakti · dative",
+      prompt: "Complete: “माता रुदितवते शिशवे दुग्धं ___।”",
+      options: ["दत्तवती", "ददाति", "ददतु", "ददुः"],
+      correct: 0,
+      explanation: "The sentence is past tense. रुदितवते and शिशवे are dative forms; दत्तवती agrees with माता."
+    },
+    {
+      topic: "Neuter noun · वस्तु",
+      prompt: "Which is the correct instrumental singular form of वस्तु?",
+      options: ["वस्तुना", "वस्तुम्", "वस्तुनोः", "वस्तुभिः"],
+      correct: 0,
+      explanation: "The worksheet lists वस्तु, वस्तुम्, वस्तुना, वस्तुनः for nominative, accusative, instrumental and genitive singular."
+    },
+    {
+      topic: "Neuter noun · dual",
+      prompt: "Choose the correct pair for “the two objects.”",
+      options: ["वस्तुः वस्तवः", "वस्तुनी", "वस्तूनि", "वस्तुभ्याम्"],
+      correct: 1,
+      explanation: "वस्तु is neuter and its nominative/accusative dual is वस्तुनी."
+    },
+    {
+      topic: "Sandhi · Ayādi",
+      prompt: "“गो + ईशः” — choose the correct Sandhi form.",
+      options: ["गईशः", "गवेशः", "गयेशः", "गौ ईशः"],
+      correct: 1,
+      explanation: "After the earlier Sandhi process, गो + ईशः becomes गवेशः. It illustrates a change before ई."
+    },
+    {
+      topic: "Sandhi · Savarṇa",
+      prompt: "Which is the Savarṇa Dīrgha result of यदि + इच्छति?",
+      options: ["यदिच्छति", "यदीच्छति", "यद्यिच्छति", "यदेष्छति"],
+      correct: 1,
+      explanation: "इ + इ combine into the long vowel ई, giving यदीच्छति."
+    },
+    {
+      topic: "Sandhi · Pūrvarūpa",
+      prompt: "“हृदये अस्ति” should become:",
+      options: ["हृदयाऽस्ति", "हृदयेऽस्ति", "हृदयास्ति", "हृदयवस्ति"],
+      correct: 1,
+      explanation: "Final ए before short अ takes Pūrvarūpa and is written with avagraha: हृदयेऽस्ति."
+    },
+    {
+      topic: "Compound · गुरु उपदेश",
+      prompt: "Which is the correct Sandhi joining गुरु + उपदेशम्?",
+      options: ["गुरू उपदेशम्", "गुवुर् उपदेशम्", "गुरूपदेशम्", "गुरवुपदेशम्"],
+      correct: 2,
+      explanation: "The exercise gives गुरूपदेशम् as the correct joined form."
+    },
+    {
+      topic: "क्तवतु participle",
+      prompt: "“गृहं ___ मित्रे अहं विश्वसिमि.” Add the क्तवतु form of आङ् + गम्.",
+      options: ["आगतवन्तः", "आगतवत्", "आगतवती", "आगतवत्याम्"],
+      correct: 1,
+      explanation: "The neuter or impersonal use in the sentence is expressed by आगतवत्."
+    },
+    {
+      topic: "क्तवतु · case agreement",
+      prompt: "“ग्रामे दीर्घकालम् ___ वृद्धेषु अस्माकम् आदरः अस्ति।” Choose the क्तवतु form of नि + वस्.",
+      options: ["निवसितवत्सु", "निवसितवद्भः", "निवसितवती", "निवसितवान्"],
+      correct: 0,
+      explanation: "वृद्धेषु is masculine locative plural, so निवसितवत्सु agrees in locative plural."
+    },
+    {
+      topic: "Root identification",
+      prompt: "The form पश्यति comes from which root?",
+      options: ["पश्", "दृश्", "श्य्", "दश्"],
+      correct: 1,
+      explanation: "पश्यति is derived from the verbal root दृश् (“to see”)."
+    },
+    {
+      topic: "Question words",
+      prompt: "The answer is “तौ दूरवाण्यौ.” Which question word is correct?",
+      options: ["ते के?", "ते कौ?", "तौ के?", "तौ कौ?"],
+      correct: 3,
+      explanation: "दूरवाण्यौ is a neuter dual; तौ कौ? is the correct dual interrogative match."
+    },
+    {
+      topic: "Sentence agreement",
+      prompt: "“बाला प्रातःकाले पञ्चवादने ___।” Which past form agrees with बाला?",
+      options: ["उदतिष्ठताम्", "उत्तिष्ठितवन्तौ", "उत्थितवती", "उत्तस्थुः"],
+      correct: 2,
+      explanation: "बाला is feminine singular. उत्थितवती is the appropriate feminine क्तवतु form."
+    },
+    {
+      topic: "Pronouns",
+      prompt: "Complete the sequence: अहम् — ___ — वयम्.",
+      options: ["माम्", "आवम्", "अवाम्", "आवाम्"],
+      correct: 3,
+      explanation: "The pronoun sequence is अहम् — आवाम् — वयम् for first-person singular, dual and plural."
+    }
+  ],
   sandhi: [
     {
       topic: "Ayādi Sandhi",
