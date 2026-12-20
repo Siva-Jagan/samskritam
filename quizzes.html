@@ -23,17 +23,30 @@
     </header>
 
     <section class="quiz-intro">
-      <a class="back-link" href="index.html">← All study pages</a>
-      <p class="eyebrow">अभ्यासः · Check your understanding</p>
-      <h1>Quick quizzes</h1>
-      <p>Choose an answer to see an explanation. Finish a set to see your score.</p>
+      <div class="quiz-intro-copy">
+        <a class="back-link" href="index.html">← All study pages</a>
+        <p class="eyebrow">अभ्यासः · Study and practice</p>
+        <h1>Sanskrit review quizzes</h1>
+        <p>Practice one question at a time, learn from instant explanations, and track your progress across the course topics.</p>
+      </div>
+      <div class="quiz-overview" aria-label="Quiz lengths">
+        <div><strong>25</strong><span>Sandhi questions</span></div>
+        <div><strong>25</strong><span>Vibhakti questions</span></div>
+        <div><strong>50</strong><span>Final review questions</span></div>
+      </div>
     </section>
 
     <section class="quiz-card" aria-label="Sanskrit quizzes">
       <div class="quiz-tabs" role="tablist" aria-label="Choose a quiz">
-        <button id="tab-sandhi" class="quiz-tab active" type="button" role="tab" aria-selected="true" aria-controls="quiz-panel" data-quiz="sandhi">Sandhi</button>
-        <button id="tab-vibhakti" class="quiz-tab" type="button" role="tab" aria-selected="false" aria-controls="quiz-panel" data-quiz="vibhakti" tabindex="-1">Vibhakti</button>
-        <button id="tab-final" class="quiz-tab" type="button" role="tab" aria-selected="false" aria-controls="quiz-panel" data-quiz="final" tabindex="-1">Final review</button>
+        <button id="tab-sandhi" class="quiz-tab active" type="button" role="tab" aria-selected="true" aria-controls="quiz-panel" data-quiz="sandhi">
+          <span>Sandhi</span><small>25 questions</small>
+        </button>
+        <button id="tab-vibhakti" class="quiz-tab" type="button" role="tab" aria-selected="false" aria-controls="quiz-panel" data-quiz="vibhakti" tabindex="-1">
+          <span>Vibhakti</span><small>25 questions</small>
+        </button>
+        <button id="tab-final" class="quiz-tab" type="button" role="tab" aria-selected="false" aria-controls="quiz-panel" data-quiz="final" tabindex="-1">
+          <span>Final review</span><small>50 questions</small>
+        </button>
       </div>
 
       <div id="quiz-panel" class="quiz-panel" role="tabpanel" aria-labelledby="tab-sandhi">
