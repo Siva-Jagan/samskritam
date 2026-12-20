@@ -53,13 +53,21 @@ git push origin HEAD
 git status --short --branch
 ```
 
-Replace the example file names with the files you changed. Use `git add -A` instead only when you have reviewed the working tree and want to stage every change. `git push origin HEAD` pushes to the matching branch on `origin`; it does not merge the branch into `main`.
+Replace the example file names with the files you changed. To stage every change instead, review the working tree and use this in place of the targeted `git add` command:
+
+```bash
+git add -A
+```
+
+`git push origin HEAD` pushes to the matching branch on `origin`; it does not merge the branch into `main`.
 
 If you are publishing a new branch for the first time, set its upstream with:
 
 ```bash
-git push --set-upstream origin <your-branch-name>
+git push --set-upstream origin agents/samskritam-wiki-page-build
 ```
+
+Replace the branch name with the output of `git branch --show-current` if you are publishing a different branch.
 
 To propose changes for `main`, push your working branch and open a pull request targeting `main`. Avoid pushing directly to `main` unless that is your project's agreed workflow. If a push is rejected because the remote branch has new commits, fetch and integrate those changes before retrying; do not force-push:
 
