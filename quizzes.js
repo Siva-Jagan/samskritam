@@ -72,10 +72,10 @@ const questionSets = {
     },
     {
       topic: "Sandhi · Ayādi",
-      prompt: "“गो + ईशः” — choose the correct Sandhi form.",
-      options: ["गईशः", "गवेशः", "गयेशः", "गौ ईशः"],
+      prompt: "In Ayādi Sandhi, what does ओ change to before a following vowel?",
+      options: ["अय्", "अव्", "आय्", "आव्"],
       correct: 1,
-      explanation: "After the earlier Sandhi process, गो + ईशः becomes गवेशः. It illustrates a change before ई."
+      explanation: "The Ayādi substitutions are ए → अय्, ओ → अव्, ऐ → आय्, and औ → आव्."
     },
     {
       topic: "Sandhi · Savarṇa",
@@ -100,10 +100,10 @@ const questionSets = {
     },
     {
       topic: "क्तवतु participle",
-      prompt: "“गृहं ___ मित्रे अहं विश्वसिमि.” Add the क्तवतु form of आङ् + गम्.",
-      options: ["आगतवन्तः", "आगतवत्", "आगतवती", "आगतवत्याम्"],
-      correct: 1,
-      explanation: "The neuter or impersonal use in the sentence is expressed by आगतवत्."
+      prompt: "Choose the क्तवतु form that agrees with masculine plural बालकाः: बालकाः ___। (क्रीड्)",
+      options: ["क्रीडितवन्तः", "क्रीडितवान्", "क्रीडितवती", "क्रीडितवत्"],
+      correct: 0,
+      explanation: "क्तवतु agrees with its subject. Masculine plural बालकाः takes क्रीडितवन्तः."
     },
     {
       topic: "क्तवतु · case agreement",
@@ -139,6 +139,216 @@ const questionSets = {
       options: ["माम्", "आवम्", "अवाम्", "आवाम्"],
       correct: 3,
       explanation: "The pronoun sequence is अहम् — आवाम् — वयम् for first-person singular, dual and plural."
+    },
+    {
+      topic: "Present tense · लट्",
+      prompt: "Choose the correct form: “बालकः पाठं ___।” (पठ्)",
+      options: ["पठसि", "पठति", "पठामि", "पठन्ति"],
+      correct: 1,
+      explanation: "बालकः is third-person singular, so पठ् in लट् is पठति."
+    },
+    {
+      topic: "Present tense · first-person plural",
+      prompt: "Complete: “वयं संस्कृतव्याकरणं ___।” (पठ्)",
+      options: ["पठावः", "पठामः", "पठथः", "पठन्ति"],
+      correct: 1,
+      explanation: "वयम् is first-person plural; the present form of पठ् is पठामः."
+    },
+    {
+      topic: "Present tense · dual agreement",
+      prompt: "Complete: “शिक्षकौ युवां ___।” (प्रच्छ्)",
+      options: ["पृच्छतः", "पृच्छथः", "पृच्छति", "पृच्छन्ति"],
+      correct: 0,
+      explanation: "शिक्षकौ is the third-person dual subject; the matching present form is पृच्छतः."
+    },
+    {
+      topic: "Future tense · second-person dual",
+      prompt: "Complete: “श्वः युवां देवाय पुष्पाणि ___।” (दा)",
+      options: ["दास्यथ", "दास्यथः", "दास्यावः", "दास्यतः"],
+      correct: 1,
+      explanation: "युवाम् is second-person dual; the future form of दा is दास्यथः."
+    },
+    {
+      topic: "Future tense · second-person plural",
+      prompt: "Complete: “यूयं विद्यालयं ___।” (गम्)",
+      options: ["गमिष्यथः", "गमिष्यतः", "गमिष्यथ", "गमिष्यत"],
+      correct: 2,
+      explanation: "यूयम् is second-person plural; the future form of गम् is गमिष्यथ."
+    },
+    {
+      topic: "Past tense · second-person plural",
+      prompt: "Complete: “यूयं ह्यः विद्यालयम् ___।” (गम्)",
+      options: ["अगच्छत", "अगच्छथः", "अगच्छताम्", "अगच्छन्"],
+      correct: 0,
+      explanation: "यूयम् is second-person plural; the लङ् form of गम् is अगच्छत."
+    },
+    {
+      topic: "Imperative · third-person plural",
+      prompt: "Complete the instruction: “शिशवः सम्यक् ___।” (हस्)",
+      options: ["हसत", "हसन्तु", "हसतु", "हसतम्"],
+      correct: 1,
+      explanation: "For a third-person plural command, लोट् uses हसन्तु."
+    },
+    {
+      topic: "Potential · first-person plural",
+      prompt: "Complete: “वयं सदा सत्यं ___।” (वद्)",
+      options: ["वदेत्", "वदेयम्", "वदेम", "वदेयुः"],
+      correct: 2,
+      explanation: "वयम् is first-person plural; the विधिलिङ् form is वदेम."
+    },
+    {
+      topic: "Root identification",
+      prompt: "Which verbal root gives the present-tense form पिबति?",
+      options: ["पा", "पठ्", "पिब्", "पी"],
+      correct: 0,
+      explanation: "पिबति is the present form derived from the root पा (“to drink”)."
+    },
+    {
+      topic: "Upasarga · अव",
+      prompt: "Complete: “अहं संस्कृतम् ___।” (अव + गम्)",
+      options: ["अवगच्छामि", "अवगच्छति", "अवचिनोमि", "अवगच्छसि"],
+      correct: 0,
+      explanation: "अहम् is first-person singular, so the correct form is अवगच्छामि."
+    },
+    {
+      topic: "Upasarga · अप",
+      prompt: "Choose the verb meaning “removes”: गुरुः शिष्यस्य अज्ञानम् ___।",
+      options: ["उपहरति", "अपहरति", "उपहरतः", "अपहरतः"],
+      correct: 1,
+      explanation: "अप + हृ forms अपहरति, “takes away/removes”; the singular verb agrees with गुरु:."
+    },
+    {
+      topic: "गुरु · genitive dual",
+      prompt: "Complete: “___ आज्ञां श्रुत्वा छात्राः पठन्ति।” (गुरु, two teachers)",
+      options: ["गुरू", "गुरुभ्याम्", "गुर्वोः", "गुरुषु"],
+      correct: 2,
+      explanation: "The command belongs to two teachers, requiring षष्ठी द्विवचन: गुर्वोः."
+    },
+    {
+      topic: "रवि · dative singular",
+      prompt: "Complete the salutation: “ॐ ___ नमः।” (रवि)",
+      options: ["रवेः", "रवये", "रविना", "रविम्"],
+      correct: 1,
+      explanation: "नमः takes चतुर्थी; the dative singular form of रवि is रवये."
+    },
+    {
+      topic: "इष्टिका · instrumental plural",
+      prompt: "Complete: “गृहम् ___ निर्मितम्।” (इष्टिका)",
+      options: ["इष्टिकाभिः", "इष्टिकाः", "इष्टिकयोः", "इष्टिकेभ्यः"],
+      correct: 0,
+      explanation: "The house is built with bricks, so तृतीया बहुवचन इष्टिकाभिः is used."
+    },
+    {
+      topic: "देश · dative singular",
+      prompt: "Complete: “सैनिकः ___ जीवनम् अर्पयति।” (देश)",
+      options: ["देशम्", "देशः", "देशात्", "देशाय"],
+      correct: 3,
+      explanation: "देश is the recipient of the soldier's dedication; चतुर्थी एकवचन is देशाय."
+    },
+    {
+      topic: "सर्प · ablative singular",
+      prompt: "Complete: “मूषकः ___ भीतः।” (सर्प)",
+      options: ["सर्पेण", "सर्पात्", "सर्पे", "सर्पम्"],
+      correct: 1,
+      explanation: "पञ्चमी expresses the source of fear: सर्पात्."
+    },
+    {
+      topic: "वाणी · instrumental singular",
+      prompt: "Complete: “बालिका मधुरया ___ उत्तरं वदति।” (वाणी)",
+      options: ["वाण्या", "वाणीम्", "वाण्यै", "वाणीनाम्"],
+      correct: 0,
+      explanation: "The voice is the means of speaking, so तृतीया एकवचन is वाण्या."
+    },
+    {
+      topic: "वस्तु · genitive plural",
+      prompt: "Which is the genitive plural form meaning “of the objects”?",
+      options: ["वस्तूनि", "वस्तूनाम्", "वस्तुभिः", "वस्तुषु"],
+      correct: 1,
+      explanation: "वस्तूनाम् is षष्ठी बहुवचन, meaning “of the objects.”"
+    },
+    {
+      topic: "वस्तु · neuter plural",
+      prompt: "Choose the nominative/accusative plural form of वस्तु.",
+      options: ["वस्तवः", "वस्तूनि", "वस्तुभिः", "वस्तूनाम्"],
+      correct: 1,
+      explanation: "For neuter nouns, nominative and accusative plural are identical; वस्तु becomes वस्तूनि."
+    },
+    {
+      topic: "वस्तु · instrumental singular",
+      prompt: "Choose the instrumental singular form of वस्तु.",
+      options: ["वस्तुना", "वस्तुम्", "वस्तुनः", "वस्तुभिः"],
+      correct: 0,
+      explanation: "वस्तुना is तृतीया एकवचन, used for “with/by an object.”"
+    },
+    {
+      topic: "गुरु · nominative dual",
+      prompt: "Complete: “___ गुरुकुले स्तः।” (गुरु, two teachers)",
+      options: ["गुरू", "गुरुभ्याम्", "गुर्वोः", "गुरवः"],
+      correct: 0,
+      explanation: "The two teachers are the subject, so प्रथमा द्विवचन is गुरू."
+    },
+    {
+      topic: "Adjective agreement",
+      prompt: "Complete: “सा ___ शाटिकां धरति।” (सुन्दर)",
+      options: ["सुन्दरः", "सुन्दरम्", "सुन्दरीं", "सुन्दरे"],
+      correct: 2,
+      explanation: "शाटिकाम् is feminine accusative singular; its adjective agrees as सुन्दरीं."
+    },
+    {
+      topic: "Pronouns · dual",
+      prompt: "Choose the first-person dual pronoun: अहम् — ___ — वयम्.",
+      options: ["माम्", "आवाम्", "युवाम्", "अस्माकम्"],
+      correct: 1,
+      explanation: "The first-person pronouns by number are अहम् (singular), आवाम् (dual), वयम् (plural)."
+    },
+    {
+      topic: "Savarṇa Dīrgha",
+      prompt: "Choose the correct form: विद्या + आलयः = ___।",
+      options: ["विद्यायलः", "विद्यालायः", "विद्यालयः", "विद्येालयः"],
+      correct: 2,
+      explanation: "आ + आ combines as आ: विद्या + आलयः → विद्यालयः."
+    },
+    {
+      topic: "Pūrvarūpa Sandhi",
+      prompt: "Join “हृदये + अस्ति” using the appropriate Sandhi.",
+      options: ["हृदयाऽस्ति", "हृदयेऽस्ति", "हृदयास्ति", "हृदयवस्ति"],
+      correct: 1,
+      explanation: "Final ए before short अ takes Pūrvarūpa; avagraha marks the elided अ: हृदयेऽस्ति."
+    },
+    {
+      topic: "Compound Sandhi",
+      prompt: "Choose the joined form of गुरु + उपदेशम्.",
+      options: ["गुरू उपदेशम्", "गुवुरुपदेशम्", "गुरूपदेशम्", "गुरवुपदेशम्"],
+      correct: 2,
+      explanation: "The correct joined form is गुरूपदेशम्."
+    },
+    {
+      topic: "क्तवतु · masculine plural",
+      prompt: "Complete: “बालकाः ___।” (क्रीड्, past action)",
+      options: ["क्रीडितवन्तः", "क्रीडितवान्", "क्रीडितवती", "क्रीडितवत्"],
+      correct: 0,
+      explanation: "The masculine plural क्तवतु form agrees with बालकाः: क्रीडितवन्तः."
+    },
+    {
+      topic: "क्तवतु · feminine singular",
+      prompt: "Choose the feminine singular क्तवतु form: “बालिका ___।” (गै, past action)",
+      options: ["गीतवान्", "गीतवन्तः", "गीतवती", "गीतवत्"],
+      correct: 2,
+      explanation: "क्तवतु agrees with the feminine singular subject बालिका: गीतवती."
+    },
+    {
+      topic: "मातृ · genitive singular",
+      prompt: "बालः ___ अनुज्ञां लब्ध्वा क्रीडनक्षेत्रं गच्छति। (मातृ)",
+      options: ["मातरम्", "मातुः", "मात्रा", "मात्रे"],
+      correct: 1,
+      explanation: "The child receives permission from his mother; the genitive singular of मातृ is मातुः."
+    },
+    {
+      topic: "सारथि · genitive singular",
+      prompt: "महाभारतयुद्धे अर्जुनस्य ___ नाम भगवान् श्रीकृष्णः। (सारथिः)",
+      options: ["सारथिनाम्", "सारथिः", "सारथेः", "सारथौ"],
+      correct: 2,
+      explanation: "The phrase means “the name of Arjuna's charioteer”; षष्ठी एकवचन of सारथि is सारथेः."
     }
   ],
   sandhi: [
@@ -272,6 +482,55 @@ const questionSets = {
       ],
       correct: 0,
       explanation: "Pūrvarūpa applies specifically when final ए or ओ is followed by short अ. Other following vowels trigger Ayādi."
+    },
+    {
+      topic: "Vṛddhi Sandhi",
+      prompt: "परम + औचित्यम् becomes…",
+      options: ["परमोचित्यम्", "परमौचित्यम्", "परमायचित्यम्", "परमौऔचित्यम्"],
+      correct: 1,
+      explanation: "अ + औ combines as औ under Vṛddhi Sandhi: परम + औचित्यम् → परमौचित्यम्."
+    },
+    {
+      topic: "Yaṇ Sandhi",
+      prompt: "इति + आदि becomes…",
+      options: ["इत्यादि", "इतीदि", "इत्यदि", "इतादि"],
+      correct: 0,
+      explanation: "इ changes to य् before a different vowel: इति + आदि → इत्यादि."
+    },
+    {
+      topic: "Vṛddhi Sandhi",
+      prompt: "महा + ऐश्वर्यम् becomes…",
+      options: ["महैश्वर्यम्", "महेश्वर्यम्", "महायैश्वर्यम्", "महाऐश्वर्यम्"],
+      correct: 0,
+      explanation: "आ + ऐ combines as ऐ under Vṛddhi Sandhi: महा + ऐश्वर्यम् → महैश्वर्यम्."
+    },
+    {
+      topic: "Guṇa Sandhi",
+      prompt: "देव + इन्द्रः becomes…",
+      options: ["देवेन्द्रः", "देवैन्द्रः", "देवयिन्द्रः", "देविन्द्रः"],
+      correct: 0,
+      explanation: "अ + इ combines as ए under Guṇa Sandhi: देव + इन्द्रः → देवेन्द्रः."
+    },
+    {
+      topic: "Savarṇa Dīrgha",
+      prompt: "विद्या + आलयः becomes…",
+      options: ["विद्यायलः", "विद्यालायः", "विद्यालयः", "विद्येालयः"],
+      correct: 2,
+      explanation: "आ + आ combines as आ under Savarṇa Dīrgha: विद्या + आलयः → विद्यालयः."
+    },
+    {
+      topic: "Yaṇ Sandhi",
+      prompt: "सु + आगतम् becomes…",
+      options: ["सुआगतम्", "स्वागतम्", "सवागतम्", "सौगतम्"],
+      correct: 1,
+      explanation: "उ changes to व् before a different vowel: सु + आगतम् → स्वागतम्."
+    },
+    {
+      topic: "Ayādi Sandhi",
+      prompt: "In Ayādi Sandhi, what does ओ change to before a following vowel?",
+      options: ["अय्", "अव्", "आय्", "आव्"],
+      correct: 1,
+      explanation: "The Ayādi substitutions are ए → अय्, ओ → अव्, ऐ → आय्, and औ → आव्."
     }
   ],
   vibhakti: [
@@ -384,6 +643,76 @@ const questionSets = {
       options: ["The giver (प्रथमा)", "The recipient (चतुर्थी)", "The object (द्वितीया)", "The source (पञ्चमी)"],
       correct: 1,
       explanation: "छात्राय is dative singular and identifies the recipient of the knowledge."
+    },
+    {
+      topic: "तृतीया · means",
+      prompt: "गृहम् ___ निर्मितम्। Choose the instrumental plural form of इष्टिका.",
+      options: ["इष्टिकाभिः", "इष्टिकाः", "इष्टिकेभ्यः", "इष्टिकयोः"],
+      correct: 0,
+      explanation: "The bricks are the means by which the house is built, so तृतीया बहुवचन इष्टिकाभिः is used."
+    },
+    {
+      topic: "चतुर्थी · recipient",
+      prompt: "माता ___ बालकाभ्यां मोदकं ददाति। Choose the agreeing form of उत्तम.",
+      options: ["उत्तमौ", "उत्तमाभ्याम्", "उत्तमेभ्यः", "उत्तमानाम्"],
+      correct: 1,
+      explanation: "बालकाभ्याम् is dative dual, so the adjective must also be dative dual: उत्तमाभ्याम्."
+    },
+    {
+      topic: "पञ्चमी · source",
+      prompt: "फलानि ___ वृक्षेभ्यः पतन्ति। Choose the agreeing form of उन्नत.",
+      options: ["उन्नतानाम्", "उन्नताभ्याम्", "उन्नतेभ्यः", "उन्नतैः"],
+      correct: 2,
+      explanation: "वृक्षेभ्यः is ablative plural, so its adjective agrees: उन्नतेभ्यः."
+    },
+    {
+      topic: "चतुर्थी · recipient",
+      prompt: "सैनिकः ___ जीवनम् अर्पयति। Choose the correct form of देश.",
+      options: ["देशम्", "देशः", "देशात्", "देशाय"],
+      correct: 3,
+      explanation: "The country is the recipient of the soldier's dedication; चतुर्थी एकवचन is देशाय."
+    },
+    {
+      topic: "पञ्चमी · cause or source",
+      prompt: "मूषकः ___ भीतः। Choose the correct form of सर्प.",
+      options: ["सर्पेण", "सर्पात्", "सर्पे", "सर्पम्"],
+      correct: 1,
+      explanation: "भीतः takes पञ्चमी to express the source of fear: सर्पात्."
+    },
+    {
+      topic: "तृतीया · instrument",
+      prompt: "बालिका मधुरया ___ उत्तरं वदति। Choose the correct form of वाणी.",
+      options: ["वाण्या", "वाणीम्", "वाण्यै", "वाणीनाम्"],
+      correct: 0,
+      explanation: "The answer is spoken with a sweet voice, so वाणी is तृतीया एकवचन: वाण्या."
+    },
+    {
+      topic: "चतुर्थी · नमः",
+      prompt: "ॐ ___ नमः। Choose the correct dative form of रवि.",
+      options: ["रवेः", "रवये", "रविना", "रविम्"],
+      correct: 1,
+      explanation: "नमः takes चतुर्थी for the one being saluted: रवये."
+    },
+    {
+      topic: "षष्ठी · possession",
+      prompt: "अध्यापिका ___ परिशीलनं करोति। Choose the genitive plural of उत्तरपत्रिका.",
+      options: ["उत्तरपत्रिकाः", "उत्तरपत्रिकया", "उत्तरपत्रिकाणाम्", "उत्तरपत्रिकाभ्यः"],
+      correct: 2,
+      explanation: "The review is of the answer sheets, so षष्ठी बहुवचन is उत्तरपत्रिकाणाम्."
+    },
+    {
+      topic: "द्वितीया · object",
+      prompt: "कविः ___ रचयति। Choose the accusative plural of कविता.",
+      options: ["कविताभिः", "कवितानाम्", "कविताः", "कवितायाम्"],
+      correct: 2,
+      explanation: "कविता is the object of रचयति, so द्वितीया बहुवचन is कविताः."
+    },
+    {
+      topic: "सप्तमी · location",
+      prompt: "अन्नं ___ अस्ति। Choose the locative dual of स्थालिका.",
+      options: ["स्थालिकानाम्", "स्थालिकाभ्याम्", "स्थालिकयोः", "स्थालिके"],
+      correct: 2,
+      explanation: "The food is in two containers; सप्तमी द्विवचन is स्थालिकयोः."
     }
   ]
 };

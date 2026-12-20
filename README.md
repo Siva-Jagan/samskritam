@@ -10,7 +10,7 @@ A lightweight, responsive study site for Sanskrit grammar and Sandhi. It brings 
 - **Grammar reference (`grammar-reference.html`)** — Covers noun cases and declensions (including dual forms of गुरु and neuter अस्थि and वस्तु), present and imperative verbs, future ability constructions, upasargas, cvi forms, and example sentences.
 - **Week 1–12 cheatsheet (`cheatsheet.html`)** — A compact bilingual revision guide based on the Week 1 through 12 course notes, with a Tamil/English language switch and sections for grammar, verbs, cases, and Sandhi.
 - **Complete source PDF (`Week1-through-12-cheatsheet.pdf`)** — The original 33-page course cheat-sheet, available for download from the wiki page.
-- **Quizzes (`quizzes.html`)** — Sandhi and Vibhakti multiple-choice quizzes. Questions provide explanations and progress feedback; completing a quiz shows a score and review of missed answers.
+- **Quizzes (`quizzes.html`)** — Three multiple-choice quizzes: 25 Sandhi questions, 25 Vibhakti questions, and a 50-question final review. Each question provides an explanation and progress feedback; finishing a quiz shows a score and review of missed answers.
 
 ## Interface and accessibility
 
