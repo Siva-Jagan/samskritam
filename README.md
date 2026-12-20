@@ -36,24 +36,37 @@ python -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000) in a browser. Press **Ctrl+C** in the terminal to stop the server. Alternatively, open `index.html` directly, though some browser configurations work better when the site is served over HTTP.
 
-## Push changes to `main`
+## Commit and push changes
 
-Review the working tree, stage the intended changes, commit them, and push the current commit to the remote `main` branch:
+Run these commands from the repository folder. Review your current branch and changes, stage only the files you intend to commit, inspect the staged changes, then commit and push the current branch:
 
 ```bash
-git status
-git add -A
-git status
+git status --short --branch
+git branch --show-current
+git remote -v
+git diff
+git add README.md quizzes.html quizzes.js site.css
+git diff --cached --check
+git diff --cached
 git commit -m "Describe your changes"
-git push origin HEAD:main
+git push origin HEAD
+git status --short --branch
 ```
 
-Check the second `git status` output before committing to make sure only the intended files are staged. If the push is rejected because `main` has newer commits, merge the latest `main` into your current branch and retry; do not force-push:
+Replace the example file names with the files you changed. Use `git add -A` instead only when you have reviewed the working tree and want to stage every change. `git push origin HEAD` pushes to the matching branch on `origin`; it does not merge the branch into `main`.
+
+If you are publishing a new branch for the first time, set its upstream with:
+
+```bash
+git push --set-upstream origin <your-branch-name>
+```
+
+To propose changes for `main`, push your working branch and open a pull request targeting `main`. Avoid pushing directly to `main` unless that is your project's agreed workflow. If a push is rejected because the remote branch has new commits, fetch and integrate those changes before retrying; do not force-push:
 
 ```bash
 git fetch origin
-git merge origin/main
-git push origin HEAD:main
+git merge origin/<your-branch-name>
+git push origin HEAD
 ```
 
 ## Publish with GitHub Pages
