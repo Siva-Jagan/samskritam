@@ -349,6 +349,146 @@ const questionSets = {
       options: ["सारथिनाम्", "सारथिः", "सारथेः", "सारथौ"],
       correct: 2,
       explanation: "The phrase means “the name of Arjuna's charioteer”; षष्ठी एकवचन of सारथि is सारथेः."
+    },
+    {
+      topic: "वस्तु · declension",
+      prompt: "Choose the correct four forms of वस्तु in nominative, accusative, instrumental and genitive singular.",
+      options: ["वस्तु, वस्तु, वस्तुना, वस्तुनः", "वस्तु, वस्तुम्, वस्तुना, वस्तुनः", "वस्तु, वस्तुम्, वस्तुने, वस्तुनः", "वस्तु, वस्तुम्, वस्तुने, वस्तुनोः"],
+      correct: 1,
+      explanation: "The neuter वस्तु forms are वस्तु (प्रथमा), वस्तु (द्वितीया), वस्तुना (तृतीया), and वस्तुनः (षष्ठी) in singular."
+    },
+    {
+      topic: "लङ् · past tense",
+      prompt: "Complete: “अहं ह्यः मन्दिरम् ___।”",
+      options: ["अगच्छामि", "अगच्छम्", "अगच्छाम", "गच्छिष्यामि"],
+      correct: 1,
+      explanation: "The subject अहम् plus ह्यः shows लङ्. The first-person singular past form is अगच्छम्."
+    },
+    {
+      topic: "लङ् · sentence check",
+      prompt: "Which sentence uses लङ् correctly?",
+      options: ["ह्यः त्वं बालकाय पारितोषिकम् अददाम्", "यूयं ह्यः परीक्षायां सम्यक् लेखितुम् अशक्नुवन्", "अहं ह्यः गृहे पाकशालायां मातुः सहाय्यम् अकरवम्", "आवां परह्यः मन्दिरे श्लोकस्पर्धाम् अशृणुव"],
+      correct: 2,
+      explanation: "अहं अकरवम् is the correct first-person singular लङ् form: “I helped my mother yesterday.”"
+    },
+    {
+      topic: "लृट् · dual future",
+      prompt: "Complete: “श्वः युवां देवालयं गत्वा देवाय पुष्पाणि ___।”",
+      options: ["दास्यतः", "दास्यावः", "दास्यथः", "दास्यथ"],
+      correct: 2,
+      explanation: "युवाम् is second-person dual, so दा in लृट् takes the dual future ending दास्यथः."
+    },
+    {
+      topic: "लृट् · future plural",
+      prompt: "Which form completes “यूयं कुशलाभ्यः उपायनं ___।”?",
+      options: ["स्वीकरिष्यथ", "स्वीकरिष्यतः", "स्वीकरिष्यामः", "स्वीकरिष्यसि"],
+      correct: 0,
+      explanation: "The subject यूयम् is second-person plural, so स्वीकरिष्यथ is the correct लृट् form."
+    },
+    {
+      topic: "विधिलिङ् · plural",
+      prompt: "Choose the correct potential form: “बालकाः उद्याने ___।”",
+      options: ["क्रीडन्ति", "क्रीडेताम्", "क्रीडेयुः", "क्रीडेम"],
+      correct: 2,
+      explanation: "बालकाः is third-person plural. In विधिलिङ्, the correct form is क्रीडेयुः."
+    },
+    {
+      topic: "विधिलिङ् · first-person plural",
+      prompt: "Complete: “वयं सर्वदा सत्यं ___।”",
+      options: ["वदेत्", "वदेम", "वदेयुः", "वदेयम्"],
+      correct: 1,
+      explanation: "For वयम्, first-person plural, the विधिलिङ् form of वद् is वदेम."
+    },
+    {
+      topic: "वृद्धि Sandhi",
+      prompt: "Join परम + औचित्यम्.",
+      options: ["परमोचित्यम्", "परमौचित्यम्", "परमाचित्यम्", "परमावचित्यम्"],
+      correct: 1,
+      explanation: "अ + औ combines into the Vṛddhi vowel औ: परम + औचित्यम् → परमौचित्यम्."
+    },
+    {
+      topic: "Ayādi Sandhi",
+      prompt: "Which is the correct Ayādi result for विष्णो + अव?",
+      options: ["विष्णोऽव", "विष्णव", "विष्णोअव", "विष्णाऽव"],
+      correct: 1,
+      explanation: "ओ changes to अव् before a vowel: विष्णो + अव → विष्णव."
+    },
+    {
+      topic: "अयादि Sandhi",
+      prompt: "In गो + ईशः, what substitution does ओ undergo before ई?",
+      options: ["अय्", "आव्", "आय्", "अव्"],
+      correct: 3,
+      explanation: "In अयादि Sandhi, ओ changes to अव् before a following vowel."
+    },
+    {
+      topic: "कर्तृ · declension",
+      prompt: "Choose the nominative, dative and genitive-plural forms of कर्तृ.",
+      options: ["कर्ता, कर्त्रे, कर्तॄणाम्", "कर्तारः, कर्त्रे, कर्तॄणाम्", "कर्ता, कर्तुः, कर्तॄणाम्", "कर्तारौ, कर्त्रे, कर्तृणाम्"],
+      correct: 0,
+      explanation: "कर्ता is the nominative singular, कर्त्रे the dative singular, and कर्तॄणाम् the genitive plural of कर्तृ."
+    },
+    {
+      topic: "जामातृ · instrumental",
+      prompt: "Complete: “श्वशुरः ___ विना भोजनं न खादति।”",
+      options: ["जामाता", "जामात्रा", "जामात्रिः", "जामातुः"],
+      correct: 1,
+      explanation: "विना accepts instrumental in this construction, and the instrumental singular of जामातृ is जामात्रा."
+    },
+    {
+      topic: "वधू · dative singular",
+      prompt: "Complete: “गुरुः ___ आशीर्वादं ददाति।”",
+      options: ["वधूः", "वध्वै", "वध्वाः", "वध्वाम्"],
+      correct: 1,
+      explanation: "The bride is the recipient of the blessing, so चतुर्थी एकवचन is वध्वै."
+    },
+    {
+      topic: "धेनु · nominative plural",
+      prompt: "Which nominative-plural form belongs to धेनु?",
+      options: ["धेन्वः", "धेनौ", "धेनूः", "धेनवः"],
+      correct: 3,
+      explanation: "The nominative plural form of धेनु is धेनवः."
+    },
+    {
+      topic: "द्रोणी · instrumental dual",
+      prompt: "Complete: “उद्यानपालकौ ___ जलम् आनयताम्।”",
+      options: ["द्रोण्या", "द्रोणीषु", "द्रोणीभ्याम्", "द्रोणीभिः"],
+      correct: 2,
+      explanation: "The two gardeners receive the action in instrumental dual, which is द्रोणीभ्याम्."
+    },
+    {
+      topic: "क्तवतु · locative plural",
+      prompt: "Choose the form for: “ग्रामे दीर्घकालम् निवस् ___ वृद्धेषु आदरः अस्ति।”",
+      options: ["निवसितवत्सु", "निवसितविद्भः", "निवसितवती", "निवसितवान्"],
+      correct: 0,
+      explanation: "वृद्धेषु is masculine locative plural, so निवसितवत्सु agrees with that case and number."
+    },
+    {
+      topic: "Root identification",
+      prompt: "Which root gives the form पिबति?",
+      options: ["पिब्", "पा", "पठ्", "पी"],
+      correct: 1,
+      explanation: "पिबति comes from the verbal root पा, meaning “to drink.”"
+    },
+    {
+      topic: "उपसर्ग · अव",
+      prompt: "Complete: “अहं संस्कृतम् ___।”",
+      options: ["अवगच्छामि", "अवगच्छसि", "अवगच्छति", "अवचिनोमि"],
+      correct: 0,
+      explanation: "अव + गम् gives अवगच्छामि for the first-person singular subject अहम्."
+    },
+    {
+      topic: "उपसर्ग · अप",
+      prompt: "Complete: “गुरुः शिष्यस्य अज्ञानम् ___।”",
+      options: ["अपहरति", "अपहरतः", "उपहरति", "उपहरतः"],
+      correct: 0,
+      explanation: "अप + हृ gives अपहरति, “removes”; it agrees with the third-person singular गुरु."
+    },
+    {
+      topic: "प्रश्नवाचक · dual",
+      prompt: "For the answer “तौ अश्वौ,” which question is correct?",
+      options: ["एते के?", "ते के?", "तौ के?", "तौ कौ?"],
+      correct: 3,
+      explanation: "अश्वौ is masculine or neuter dual; तौ कौ? is the matching dual interrogative."
     }
   ],
   sandhi: [
