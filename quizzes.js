@@ -3,6 +3,7 @@ const questionSets = {
     {
       topic: "Imperative · लोट्",
       prompt: "“हे द्वारपाल! त्वम् अत्र अतिथिम् ___।” Choose the correct form of आङ् + नी.",
+      promptSa: "हे द्वारपाल! त्वम् अत्र अतिथिम् ___। आङ् + नी धातोः उचितं रूपं चिनुत।",
       options: ["आनयत", "आनय", "आनयात्", "आनयाव"],
       correct: 1,
       explanation: "The subject is त्वम् in the imperative; the singular लोट् form is आनय."
@@ -10,6 +11,7 @@ const questionSets = {
     {
       topic: "Present tense · लट्",
       prompt: "“अहं पुस्तकं ___।” Choose the correct form of पठ्.",
+      promptSa: "अहं पुस्तकं ___। पठ्-धातोः उचितं रूपं चिनुत।",
       options: ["पठामि", "पठसि", "पठति", "पठामः"],
       correct: 0,
       explanation: "For अहम्, first-person singular of पठ् in लट् is पठामि."
@@ -17,6 +19,7 @@ const questionSets = {
     {
       topic: "Past tense · लङ्",
       prompt: "“अहं ह्यः मन्दिरम् ___।” Choose the correct form of गम्.",
+      promptSa: "अहं ह्यः मन्दिरम् ___। गम्-धातोः उचितं लङ्-रूपं चिनुत।",
       options: ["गच्छामि", "अगच्छाम्", "अगच्छम्", "गच्छिष्यामि"],
       correct: 2,
       explanation: "अहम्, ह्यः and लङ् require the first-person singular past form अगच्छम्."
@@ -24,6 +27,7 @@ const questionSets = {
     {
       topic: "Future tense · लृट्",
       prompt: "“यूयं कुशलाभ्यः उपायनं ___।” Choose the correct form of स्वीकृ.",
+      promptSa: "यूयं कुशलाभ्यः उपायनं ___। स्वीकृ-धातोः उचितं लृट्-रूपं चिनुत।",
       options: ["स्वीकरिष्यथ", "स्वीकरिष्यतः", "स्वीकरिष्यामः", "स्वीकरिष्यसि"],
       correct: 0,
       explanation: "स्वीकृ meaning “accept” uses लृट्; for यूयम्, the form is स्वीकरिष्यथ."
@@ -31,6 +35,7 @@ const questionSets = {
     {
       topic: "Potential · विधिलिङ्",
       prompt: "Choose the correct potential form: “बालकाः उद्याने ___।”",
+      promptSa: "उचितं विधिलिङ्-रूपं चिनुत: बालकाः उद्याने ___।",
       options: ["क्रीडन्ति", "क्रीडेताम्", "क्रीडेयुः", "क्रीडेम"],
       correct: 2,
       explanation: "The plural third-person subject बालकाः takes क्रीडेयुः in विधिलिङ्."
@@ -38,6 +43,7 @@ const questionSets = {
     {
       topic: "Future · dual",
       prompt: "“युवां बालकाय पुस्तकं ___।” Choose the correct future form of दा.",
+      promptSa: "युवां बालकाय पुस्तकं ___। दा-धातोः उचितं लृट्-रूपं चिनुत।",
       options: ["दास्यथः", "दास्यथ", "दास्यावः", "दास्यतः"],
       correct: 0,
       explanation: "For the dual second person, युवाम्, the लृट् form of दा is दास्यथः."
@@ -45,6 +51,7 @@ const questionSets = {
     {
       topic: "Vibhakti · instrumental",
       prompt: "“उद्यानपालकौ द्रोणीभ्यां जलम् ___।” Choose the correct verb.",
+      promptSa: "उद्यानपालकौ द्रोणीभ्यां जलम् ___। उचितं क्रियापदं चिनुत।",
       options: ["आनयताम्", "आनयतः", "आनयत", "आनयन्ति"],
       correct: 0,
       explanation: "उद्यानपालकौ is dual, and द्रोणीभ्याम् is instrumental dual. The dual imperative verb is आनयताम्."
@@ -52,6 +59,7 @@ const questionSets = {
     {
       topic: "Vibhakti · dative",
       prompt: "Complete: “माता रुदितवते शिशवे दुग्धं ___।”",
+      promptSa: "वाक्यं पूरयत: माता रुदितवते शिशवे दुग्धं ___।",
       options: ["दत्तवती", "ददाति", "ददतु", "ददुः"],
       correct: 0,
       explanation: "The sentence is past tense. रुदितवते and शिशवे are dative forms; दत्तवती agrees with माता."
@@ -59,6 +67,7 @@ const questionSets = {
     {
       topic: "Neuter noun · वस्तु",
       prompt: "Which is the correct instrumental singular form of वस्तु?",
+      promptSa: "वस्तु-शब्दस्य तृतीया-एकवचनरूपं किम्?",
       options: ["वस्तुना", "वस्तुम्", "वस्तुनोः", "वस्तुभिः"],
       correct: 0,
       explanation: "The worksheet lists वस्तु, वस्तुम्, वस्तुना, वस्तुनः for nominative, accusative, instrumental and genitive singular."
@@ -66,6 +75,7 @@ const questionSets = {
     {
       topic: "Neuter noun · dual",
       prompt: "Choose the correct pair for “the two objects.”",
+      promptSa: "द्वयोः वस्तुनोः कृते उचितं रूपं चिनुत।",
       options: ["वस्तुः वस्तवः", "वस्तुनी", "वस्तूनि", "वस्तुभ्याम्"],
       correct: 1,
       explanation: "वस्तु is neuter and its nominative/accusative dual is वस्तुनी."
@@ -73,6 +83,7 @@ const questionSets = {
     {
       topic: "Sandhi · Ayādi",
       prompt: "In Ayādi Sandhi, what does ओ change to before a following vowel?",
+      promptSa: "अयादि-सन्धौ परवर्तिनि स्वरवर्णे ओकारस्य स्थाने किं भवति?",
       options: ["अय्", "अव्", "आय्", "आव्"],
       correct: 1,
       explanation: "The Ayādi substitutions are ए → अय्, ओ → अव्, ऐ → आय्, and औ → आव्."
@@ -80,6 +91,7 @@ const questionSets = {
     {
       topic: "Sandhi · Savarṇa",
       prompt: "Which is the Savarṇa Dīrgha result of यदि + इच्छति?",
+      promptSa: "यदि + इच्छति इत्यस्य सवर्णदीर्घसन्धिना निष्पन्नं रूपं किम्?",
       options: ["यदिच्छति", "यदीच्छति", "यद्यिच्छति", "यदेष्छति"],
       correct: 1,
       explanation: "इ + इ combine into the long vowel ई, giving यदीच्छति."
@@ -87,6 +99,7 @@ const questionSets = {
     {
       topic: "Sandhi · Pūrvarūpa",
       prompt: "“हृदये अस्ति” should become:",
+      promptSa: "हृदये + अस्ति इत्यस्य उचितं सन्धिरूपं चिनुत।",
       options: ["हृदयाऽस्ति", "हृदयेऽस्ति", "हृदयास्ति", "हृदयवस्ति"],
       correct: 1,
       explanation: "Final ए before short अ takes Pūrvarūpa and is written with avagraha: हृदयेऽस्ति."
@@ -94,6 +107,7 @@ const questionSets = {
     {
       topic: "Compound · गुरु उपदेश",
       prompt: "Which is the correct Sandhi joining गुरु + उपदेशम्?",
+      promptSa: "गुरु + उपदेशम् इत्योः सन्धिना निष्पन्नं उचितं रूपं किम्?",
       options: ["गुरू उपदेशम्", "गुवुर् उपदेशम्", "गुरूपदेशम्", "गुरवुपदेशम्"],
       correct: 2,
       explanation: "The exercise gives गुरूपदेशम् as the correct joined form."
@@ -101,6 +115,7 @@ const questionSets = {
     {
       topic: "क्तवतु participle",
       prompt: "Choose the क्तवतु form that agrees with masculine plural बालकाः: बालकाः ___। (क्रीड्)",
+      promptSa: "बालकाः इत्यनेन सह सङ्गतं पुल्लिङ्ग-बहुवचनस्य क्तवतु-रूपं चिनुत: बालकाः ___। (क्रीड्)",
       options: ["क्रीडितवन्तः", "क्रीडितवान्", "क्रीडितवती", "क्रीडितवत्"],
       correct: 0,
       explanation: "क्तवतु agrees with its subject. Masculine plural बालकाः takes क्रीडितवन्तः."
@@ -108,6 +123,7 @@ const questionSets = {
     {
       topic: "क्तवतु · case agreement",
       prompt: "“ग्रामे दीर्घकालम् ___ वृद्धेषु अस्माकम् आदरः अस्ति।” Choose the क्तवतु form of नि + वस्.",
+      promptSa: "ग्रामे दीर्घकालम् ___ वृद्धेषु अस्माकम् आदरः अस्ति। नि + वस् धातोः क्तवतु-रूपं चिनुत।",
       options: ["निवसितवत्सु", "निवसितवद्भः", "निवसितवती", "निवसितवान्"],
       correct: 0,
       explanation: "वृद्धेषु is masculine locative plural, so निवसितवत्सु agrees in locative plural."
@@ -115,6 +131,7 @@ const questionSets = {
     {
       topic: "Root identification",
       prompt: "The form पश्यति comes from which root?",
+      promptSa: "पश्यति इति रूपं कस्मात् धातोः निष्पद्यते?",
       options: ["पश्", "दृश्", "श्य्", "दश्"],
       correct: 1,
       explanation: "पश्यति is derived from the verbal root दृश् (“to see”)."
@@ -122,6 +139,7 @@ const questionSets = {
     {
       topic: "Question words",
       prompt: "The answer is “तौ दूरवाण्यौ.” Which question word is correct?",
+      promptSa: "उत्तरं तौ दूरवाण्यौ इति अस्ति। उचितं प्रश्नवाचकपदं चिनुत।",
       options: ["ते के?", "ते कौ?", "तौ के?", "तौ कौ?"],
       correct: 3,
       explanation: "दूरवाण्यौ is a neuter dual; तौ कौ? is the correct dual interrogative match."
@@ -129,6 +147,7 @@ const questionSets = {
     {
       topic: "Sentence agreement",
       prompt: "“बाला प्रातःकाले पञ्चवादने ___।” Which past form agrees with बाला?",
+      promptSa: "बाला प्रातःकाले पञ्चवादने ___। बाला इत्यनेन सह सङ्गतं भूतकालिकं रूपं चिनुत।",
       options: ["उदतिष्ठताम्", "उत्तिष्ठितवन्तौ", "उत्थितवती", "उत्तस्थुः"],
       correct: 2,
       explanation: "बाला is feminine singular. उत्थितवती is the appropriate feminine क्तवतु form."
@@ -136,6 +155,7 @@ const questionSets = {
     {
       topic: "Pronouns",
       prompt: "Complete the sequence: अहम् — ___ — वयम्.",
+      promptSa: "क्रमं पूरयत: अहम् — ___ — वयम्।",
       options: ["माम्", "आवम्", "अवाम्", "आवाम्"],
       correct: 3,
       explanation: "The pronoun sequence is अहम् — आवाम् — वयम् for first-person singular, dual and plural."
@@ -143,6 +163,7 @@ const questionSets = {
     {
       topic: "Present tense · लट्",
       prompt: "Choose the correct form: “बालकः पाठं ___।” (पठ्)",
+      promptSa: "उचितं रूपं चिनुत: बालकः पाठं ___। (पठ्)",
       options: ["पठसि", "पठति", "पठामि", "पठन्ति"],
       correct: 1,
       explanation: "बालकः is third-person singular, so पठ् in लट् is पठति."
@@ -150,6 +171,7 @@ const questionSets = {
     {
       topic: "Present tense · first-person plural",
       prompt: "Complete: “वयं संस्कृतव्याकरणं ___।” (पठ्)",
+      promptSa: "वाक्यं पूरयत: वयं संस्कृतव्याकरणं ___। (पठ्)",
       options: ["पठावः", "पठामः", "पठथः", "पठन्ति"],
       correct: 1,
       explanation: "वयम् is first-person plural; the present form of पठ् is पठामः."
@@ -157,6 +179,7 @@ const questionSets = {
     {
       topic: "Present tense · dual agreement",
       prompt: "Complete: “शिक्षकौ युवां ___।” (प्रच्छ्)",
+      promptSa: "वाक्यं पूरयत: शिक्षकौ युवां ___। (प्रच्छ्)",
       options: ["पृच्छतः", "पृच्छथः", "पृच्छति", "पृच्छन्ति"],
       correct: 0,
       explanation: "शिक्षकौ is the third-person dual subject; the matching present form is पृच्छतः."
@@ -164,6 +187,7 @@ const questionSets = {
     {
       topic: "Future tense · second-person dual",
       prompt: "Complete: “श्वः युवां देवाय पुष्पाणि ___।” (दा)",
+      promptSa: "वाक्यं पूरयत: श्वः युवां देवाय पुष्पाणि ___। (दा)",
       options: ["दास्यथ", "दास्यथः", "दास्यावः", "दास्यतः"],
       correct: 1,
       explanation: "युवाम् is second-person dual; the future form of दा is दास्यथः."
@@ -171,6 +195,7 @@ const questionSets = {
     {
       topic: "Future tense · second-person plural",
       prompt: "Complete: “यूयं विद्यालयं ___।” (गम्)",
+      promptSa: "वाक्यं पूरयत: यूयं विद्यालयं ___। (गम्)",
       options: ["गमिष्यथः", "गमिष्यतः", "गमिष्यथ", "गमिष्यत"],
       correct: 2,
       explanation: "यूयम् is second-person plural; the future form of गम् is गमिष्यथ."
@@ -178,6 +203,7 @@ const questionSets = {
     {
       topic: "Past tense · second-person plural",
       prompt: "Complete: “यूयं ह्यः विद्यालयम् ___।” (गम्)",
+      promptSa: "वाक्यं पूरयत: यूयं ह्यः विद्यालयम् ___। (गम्)",
       options: ["अगच्छत", "अगच्छथः", "अगच्छताम्", "अगच्छन्"],
       correct: 0,
       explanation: "यूयम् is second-person plural; the लङ् form of गम् is अगच्छत."
@@ -185,6 +211,7 @@ const questionSets = {
     {
       topic: "Imperative · third-person plural",
       prompt: "Complete the instruction: “शिशवः सम्यक् ___।” (हस्)",
+      promptSa: "आज्ञावाक्यं पूरयत: शिशवः सम्यक् ___। (हस्)",
       options: ["हसत", "हसन्तु", "हसतु", "हसतम्"],
       correct: 1,
       explanation: "For a third-person plural command, लोट् uses हसन्तु."
@@ -192,6 +219,7 @@ const questionSets = {
     {
       topic: "Potential · first-person plural",
       prompt: "Complete: “वयं सदा सत्यं ___।” (वद्)",
+      promptSa: "वाक्यं पूरयत: वयं सदा सत्यं ___। (वद्)",
       options: ["वदेत्", "वदेयम्", "वदेम", "वदेयुः"],
       correct: 2,
       explanation: "वयम् is first-person plural; the विधिलिङ् form is वदेम."
@@ -199,6 +227,7 @@ const questionSets = {
     {
       topic: "Root identification",
       prompt: "Which verbal root gives the present-tense form पिबति?",
+      promptSa: "पिबति इति वर्तमानकालिकं रूपं कस्मात् धातोः निष्पद्यते?",
       options: ["पा", "पठ्", "पिब्", "पी"],
       correct: 0,
       explanation: "पिबति is the present form derived from the root पा (“to drink”)."
@@ -206,6 +235,7 @@ const questionSets = {
     {
       topic: "Upasarga · अव",
       prompt: "Complete: “अहं संस्कृतम् ___।” (अव + गम्)",
+      promptSa: "वाक्यं पूरयत: अहं संस्कृतम् ___। (अव + गम्)",
       options: ["अवगच्छामि", "अवगच्छति", "अवचिनोमि", "अवगच्छसि"],
       correct: 0,
       explanation: "अहम् is first-person singular, so the correct form is अवगच्छामि."
@@ -213,6 +243,7 @@ const questionSets = {
     {
       topic: "Upasarga · अप",
       prompt: "Choose the verb meaning “removes”: गुरुः शिष्यस्य अज्ञानम् ___।",
+      promptSa: "‘दूरीकरोति’ इत्यर्थे उचितं क्रियापदं चिनुत: गुरुः शिष्यस्य अज्ञानम् ___।",
       options: ["उपहरति", "अपहरति", "उपहरतः", "अपहरतः"],
       correct: 1,
       explanation: "अप + हृ forms अपहरति, “takes away/removes”; the singular verb agrees with गुरु:."
@@ -220,6 +251,7 @@ const questionSets = {
     {
       topic: "गुरु · genitive dual",
       prompt: "Complete: “___ आज्ञां श्रुत्वा छात्राः पठन्ति।” (गुरु, two teachers)",
+      promptSa: "द्वयोः गुरूणां षष्ठी-द्विवचनरूपेण वाक्यं पूरयत: ___ आज्ञां श्रुत्वा छात्राः पठन्ति।",
       options: ["गुरू", "गुरुभ्याम्", "गुर्वोः", "गुरुषु"],
       correct: 2,
       explanation: "The command belongs to two teachers, requiring षष्ठी द्विवचन: गुर्वोः."
@@ -227,6 +259,7 @@ const questionSets = {
     {
       topic: "रवि · dative singular",
       prompt: "Complete the salutation: “ॐ ___ नमः।” (रवि)",
+      promptSa: "नमस्कारवाक्यं पूरयत: ॐ ___ नमः। (रवि)",
       options: ["रवेः", "रवये", "रविना", "रविम्"],
       correct: 1,
       explanation: "नमः takes चतुर्थी; the dative singular form of रवि is रवये."
@@ -234,6 +267,7 @@ const questionSets = {
     {
       topic: "इष्टिका · instrumental plural",
       prompt: "Complete: “गृहम् ___ निर्मितम्।” (इष्टिका)",
+      promptSa: "वाक्यं पूरयत: गृहम् ___ निर्मितम्। (इष्टिका)",
       options: ["इष्टिकाभिः", "इष्टिकाः", "इष्टिकयोः", "इष्टिकेभ्यः"],
       correct: 0,
       explanation: "The house is built with bricks, so तृतीया बहुवचन इष्टिकाभिः is used."
@@ -241,6 +275,7 @@ const questionSets = {
     {
       topic: "देश · dative singular",
       prompt: "Complete: “सैनिकः ___ जीवनम् अर्पयति।” (देश)",
+      promptSa: "वाक्यं पूरयत: सैनिकः ___ जीवनम् अर्पयति। (देश)",
       options: ["देशम्", "देशः", "देशात्", "देशाय"],
       correct: 3,
       explanation: "देश is the recipient of the soldier's dedication; चतुर्थी एकवचन is देशाय."
@@ -248,6 +283,7 @@ const questionSets = {
     {
       topic: "सर्प · ablative singular",
       prompt: "Complete: “मूषकः ___ भीतः।” (सर्प)",
+      promptSa: "वाक्यं पूरयत: मूषकः ___ भीतः। (सर्प)",
       options: ["सर्पेण", "सर्पात्", "सर्पे", "सर्पम्"],
       correct: 1,
       explanation: "पञ्चमी expresses the source of fear: सर्पात्."
@@ -255,6 +291,7 @@ const questionSets = {
     {
       topic: "वाणी · instrumental singular",
       prompt: "Complete: “बालिका मधुरया ___ उत्तरं वदति।” (वाणी)",
+      promptSa: "वाक्यं पूरयत: बालिका मधुरया ___ उत्तरं वदति। (वाणी)",
       options: ["वाण्या", "वाणीम्", "वाण्यै", "वाणीनाम्"],
       correct: 0,
       explanation: "The voice is the means of speaking, so तृतीया एकवचन is वाण्या."
@@ -262,6 +299,7 @@ const questionSets = {
     {
       topic: "वस्तु · genitive plural",
       prompt: "Which is the genitive plural form meaning “of the objects”?",
+      promptSa: "वस्तु-शब्दस्य षष्ठी-बहुवचनरूपं किम्?",
       options: ["वस्तूनि", "वस्तूनाम्", "वस्तुभिः", "वस्तुषु"],
       correct: 1,
       explanation: "वस्तूनाम् is षष्ठी बहुवचन, meaning “of the objects.”"
@@ -269,6 +307,7 @@ const questionSets = {
     {
       topic: "वस्तु · neuter plural",
       prompt: "Choose the nominative/accusative plural form of वस्तु.",
+      promptSa: "वस्तु-शब्दस्य प्रथमा-द्वितीया-बहुवचनरूपं चिनुत।",
       options: ["वस्तवः", "वस्तूनि", "वस्तुभिः", "वस्तूनाम्"],
       correct: 1,
       explanation: "For neuter nouns, nominative and accusative plural are identical; वस्तु becomes वस्तूनि."
@@ -276,6 +315,7 @@ const questionSets = {
     {
       topic: "वस्तु · instrumental singular",
       prompt: "Choose the instrumental singular form of वस्तु.",
+      promptSa: "वस्तु-शब्दस्य तृतीया-एकवचनरूपं चिनुत।",
       options: ["वस्तुना", "वस्तुम्", "वस्तुनः", "वस्तुभिः"],
       correct: 0,
       explanation: "वस्तुना is तृतीया एकवचन, used for “with/by an object.”"
@@ -283,6 +323,7 @@ const questionSets = {
     {
       topic: "गुरु · nominative dual",
       prompt: "Complete: “___ गुरुकुले स्तः।” (गुरु, two teachers)",
+      promptSa: "द्वयोः गुरूणां प्रथमा-द्विवचनरूपेण वाक्यं पूरयत: ___ गुरुकुले स्तः।",
       options: ["गुरू", "गुरुभ्याम्", "गुर्वोः", "गुरवः"],
       correct: 0,
       explanation: "The two teachers are the subject, so प्रथमा द्विवचन is गुरू."
@@ -290,6 +331,7 @@ const questionSets = {
     {
       topic: "Adjective agreement",
       prompt: "Complete: “सा ___ शाटिकां धरति।” (सुन्दर)",
+      promptSa: "वाक्यं पूरयत: सा ___ शाटिकां धरति। (सुन्दर)",
       options: ["सुन्दरः", "सुन्दरम्", "सुन्दरीं", "सुन्दरे"],
       correct: 2,
       explanation: "शाटिकाम् is feminine accusative singular; its adjective agrees as सुन्दरीं."
@@ -297,6 +339,7 @@ const questionSets = {
     {
       topic: "Pronouns · dual",
       prompt: "Choose the first-person dual pronoun: अहम् — ___ — वयम्.",
+      promptSa: "अहम् — ___ — वयम् इति क्रमस्य प्रथमपुरुष-द्विवचन-सर्वनाम चिनुत।",
       options: ["माम्", "आवाम्", "युवाम्", "अस्माकम्"],
       correct: 1,
       explanation: "The first-person pronouns by number are अहम् (singular), आवाम् (dual), वयम् (plural)."
@@ -304,6 +347,7 @@ const questionSets = {
     {
       topic: "Savarṇa Dīrgha",
       prompt: "Choose the correct form: विद्या + आलयः = ___।",
+      promptSa: "विद्या + आलयः = ___। उचितं सन्धिरूपं चिनुत।",
       options: ["विद्यायलः", "विद्यालायः", "विद्यालयः", "विद्येालयः"],
       correct: 2,
       explanation: "आ + आ combines as आ: विद्या + आलयः → विद्यालयः."
@@ -311,6 +355,7 @@ const questionSets = {
     {
       topic: "Pūrvarūpa Sandhi",
       prompt: "Join “हृदये + अस्ति” using the appropriate Sandhi.",
+      promptSa: "हृदये + अस्ति इत्योः उचितया सन्धिना मेलयत।",
       options: ["हृदयाऽस्ति", "हृदयेऽस्ति", "हृदयास्ति", "हृदयवस्ति"],
       correct: 1,
       explanation: "Final ए before short अ takes Pūrvarūpa; avagraha marks the elided अ: हृदयेऽस्ति."
@@ -318,6 +363,7 @@ const questionSets = {
     {
       topic: "Compound Sandhi",
       prompt: "Choose the joined form of गुरु + उपदेशम्.",
+      promptSa: "गुरु + उपदेशम् इत्योः संयुक्तं सन्धिरूपं चिनुत।",
       options: ["गुरू उपदेशम्", "गुवुरुपदेशम्", "गुरूपदेशम्", "गुरवुपदेशम्"],
       correct: 2,
       explanation: "The correct joined form is गुरूपदेशम्."
@@ -325,6 +371,7 @@ const questionSets = {
     {
       topic: "क्तवतु · masculine plural",
       prompt: "Complete: “बालकाः ___।” (क्रीड्, past action)",
+      promptSa: "भूतक्रियायाः कृते क्रीड्-धातोः क्तवतु-रूपेण वाक्यं पूरयत: बालकाः ___।",
       options: ["क्रीडितवन्तः", "क्रीडितवान्", "क्रीडितवती", "क्रीडितवत्"],
       correct: 0,
       explanation: "The masculine plural क्तवतु form agrees with बालकाः: क्रीडितवन्तः."
@@ -332,6 +379,7 @@ const questionSets = {
     {
       topic: "क्तवतु · feminine singular",
       prompt: "Choose the feminine singular क्तवतु form: “बालिका ___।” (गै, past action)",
+      promptSa: "गै-धातोः भूतक्रियायाः स्त्रीलिङ्ग-एकवचनस्य क्तवतु-रूपं चिनुत: बालिका ___।",
       options: ["गीतवान्", "गीतवन्तः", "गीतवती", "गीतवत्"],
       correct: 2,
       explanation: "क्तवतु agrees with the feminine singular subject बालिका: गीतवती."
@@ -339,6 +387,7 @@ const questionSets = {
     {
       topic: "मातृ · genitive singular",
       prompt: "बालः ___ अनुज्ञां लब्ध्वा क्रीडनक्षेत्रं गच्छति। (मातृ)",
+      promptSa: "मातृ-शब्दस्य षष्ठी-एकवचनरूपेण रिक्तस्थानं पूरयत: बालः ___ अनुज्ञां लब्ध्वा क्रीडनक्षेत्रं गच्छति।",
       options: ["मातरम्", "मातुः", "मात्रा", "मात्रे"],
       correct: 1,
       explanation: "The child receives permission from his mother; the genitive singular of मातृ is मातुः."
@@ -346,6 +395,7 @@ const questionSets = {
     {
       topic: "सारथि · genitive singular",
       prompt: "महाभारतयुद्धे अर्जुनस्य ___ नाम भगवान् श्रीकृष्णः। (सारथिः)",
+      promptSa: "सारथि-शब्दस्य षष्ठी-एकवचनरूपेण वाक्यं पूरयत: महाभारतयुद्धे अर्जुनस्य ___ नाम भगवान् श्रीकृष्णः।",
       options: ["सारथिनाम्", "सारथिः", "सारथेः", "सारथौ"],
       correct: 2,
       explanation: "The phrase means “the name of Arjuna's charioteer”; षष्ठी एकवचन of सारथि is सारथेः."
@@ -353,6 +403,7 @@ const questionSets = {
     {
       topic: "वस्तु · declension",
       prompt: "Choose the correct four forms of वस्तु in nominative, accusative, instrumental and genitive singular.",
+      promptSa: "वस्तु-शब्दस्य प्रथमा, द्वितीया, तृतीया तथा षष्ठी-एकवचनस्य चत्वारि उचितानि रूपाणि चिनुत।",
       options: ["वस्तु, वस्तु, वस्तुना, वस्तुनः", "वस्तु, वस्तुम्, वस्तुना, वस्तुनः", "वस्तु, वस्तुम्, वस्तुने, वस्तुनः", "वस्तु, वस्तुम्, वस्तुने, वस्तुनोः"],
       correct: 1,
       explanation: "The neuter वस्तु forms are वस्तु (प्रथमा), वस्तु (द्वितीया), वस्तुना (तृतीया), and वस्तुनः (षष्ठी) in singular."
@@ -360,6 +411,7 @@ const questionSets = {
     {
       topic: "लङ् · past tense",
       prompt: "Complete: “अहं ह्यः मन्दिरम् ___।”",
+      promptSa: "वाक्यं पूरयत: अहं ह्यः मन्दिरम् ___।",
       options: ["अगच्छामि", "अगच्छम्", "अगच्छाम", "गच्छिष्यामि"],
       correct: 1,
       explanation: "The subject अहम् plus ह्यः shows लङ्. The first-person singular past form is अगच्छम्."
@@ -367,6 +419,7 @@ const questionSets = {
     {
       topic: "लङ् · sentence check",
       prompt: "Which sentence uses लङ् correctly?",
+      promptSa: "लङ्-लकारस्य उचितः प्रयोगः कस्मिन् वाक्ये अस्ति?",
       options: ["ह्यः त्वं बालकाय पारितोषिकम् अददाम्", "यूयं ह्यः परीक्षायां सम्यक् लेखितुम् अशक्नुवन्", "अहं ह्यः गृहे पाकशालायां मातुः सहाय्यम् अकरवम्", "आवां परह्यः मन्दिरे श्लोकस्पर्धाम् अशृणुव"],
       correct: 2,
       explanation: "अहं अकरवम् is the correct first-person singular लङ् form: “I helped my mother yesterday.”"
@@ -374,6 +427,7 @@ const questionSets = {
     {
       topic: "लृट् · dual future",
       prompt: "Complete: “श्वः युवां देवालयं गत्वा देवाय पुष्पाणि ___।”",
+      promptSa: "वाक्यं पूरयत: श्वः युवां देवालयं गत्वा देवाय पुष्पाणि ___।",
       options: ["दास्यतः", "दास्यावः", "दास्यथः", "दास्यथ"],
       correct: 2,
       explanation: "युवाम् is second-person dual, so दा in लृट् takes the dual future ending दास्यथः."
@@ -381,6 +435,7 @@ const questionSets = {
     {
       topic: "लृट् · future plural",
       prompt: "Which form completes “यूयं कुशलाभ्यः उपायनं ___।”?",
+      promptSa: "यूयं कुशलाभ्यः उपायनं ___। वाक्यं पूरयितुं उचितं लृट्-रूपं चिनुत।",
       options: ["स्वीकरिष्यथ", "स्वीकरिष्यतः", "स्वीकरिष्यामः", "स्वीकरिष्यसि"],
       correct: 0,
       explanation: "The subject यूयम् is second-person plural, so स्वीकरिष्यथ is the correct लृट् form."
@@ -388,6 +443,7 @@ const questionSets = {
     {
       topic: "विधिलिङ् · plural",
       prompt: "Choose the correct potential form: “बालकाः उद्याने ___।”",
+      promptSa: "उचितं विधिलिङ्-रूपं चिनुत: बालकाः उद्याने ___।",
       options: ["क्रीडन्ति", "क्रीडेताम्", "क्रीडेयुः", "क्रीडेम"],
       correct: 2,
       explanation: "बालकाः is third-person plural. In विधिलिङ्, the correct form is क्रीडेयुः."
@@ -395,6 +451,7 @@ const questionSets = {
     {
       topic: "विधिलिङ् · first-person plural",
       prompt: "Complete: “वयं सर्वदा सत्यं ___।”",
+      promptSa: "वाक्यं पूरयत: वयं सर्वदा सत्यं ___।",
       options: ["वदेत्", "वदेम", "वदेयुः", "वदेयम्"],
       correct: 1,
       explanation: "For वयम्, first-person plural, the विधिलिङ् form of वद् is वदेम."
@@ -402,6 +459,7 @@ const questionSets = {
     {
       topic: "वृद्धि Sandhi",
       prompt: "Join परम + औचित्यम्.",
+      promptSa: "परम + औचित्यम् इत्योः सन्धिं कुरुत।",
       options: ["परमोचित्यम्", "परमौचित्यम्", "परमाचित्यम्", "परमावचित्यम्"],
       correct: 1,
       explanation: "अ + औ combines into the Vṛddhi vowel औ: परम + औचित्यम् → परमौचित्यम्."
@@ -409,6 +467,7 @@ const questionSets = {
     {
       topic: "Ayādi Sandhi",
       prompt: "Which is the correct Ayādi result for विष्णो + अव?",
+      promptSa: "विष्णो + अव इत्योः उचितं अयादि-सन्धिरूपं किम्?",
       options: ["विष्णोऽव", "विष्णव", "विष्णोअव", "विष्णाऽव"],
       correct: 1,
       explanation: "ओ changes to अव् before a vowel: विष्णो + अव → विष्णव."
@@ -416,6 +475,7 @@ const questionSets = {
     {
       topic: "अयादि Sandhi",
       prompt: "In गो + ईशः, what substitution does ओ undergo before ई?",
+      promptSa: "गो + ईशः इत्यत्र ईकारात् पूर्वम् ओकारस्य स्थाने कः आदेशः भवति?",
       options: ["अय्", "आव्", "आय्", "अव्"],
       correct: 3,
       explanation: "In अयादि Sandhi, ओ changes to अव् before a following vowel."
@@ -423,6 +483,7 @@ const questionSets = {
     {
       topic: "कर्तृ · declension",
       prompt: "Choose the nominative, dative and genitive-plural forms of कर्तृ.",
+      promptSa: "कर्तृ-शब्दस्य प्रथमा, चतुर्थी तथा षष्ठी-बहुवचनरूपाणि चिनुत।",
       options: ["कर्ता, कर्त्रे, कर्तॄणाम्", "कर्तारः, कर्त्रे, कर्तॄणाम्", "कर्ता, कर्तुः, कर्तॄणाम्", "कर्तारौ, कर्त्रे, कर्तृणाम्"],
       correct: 0,
       explanation: "कर्ता is the nominative singular, कर्त्रे the dative singular, and कर्तॄणाम् the genitive plural of कर्तृ."
@@ -430,6 +491,7 @@ const questionSets = {
     {
       topic: "जामातृ · instrumental",
       prompt: "Complete: “श्वशुरः ___ विना भोजनं न खादति।”",
+      promptSa: "जामातृ-शब्दस्य उचितं रूपं योजयित्वा वाक्यं पूरयत: श्वशुरः ___ विना भोजनं न खादति।",
       options: ["जामाता", "जामात्रा", "जामात्रिः", "जामातुः"],
       correct: 1,
       explanation: "विना accepts instrumental in this construction, and the instrumental singular of जामातृ is जामात्रा."
@@ -437,6 +499,7 @@ const questionSets = {
     {
       topic: "वधू · dative singular",
       prompt: "Complete: “गुरुः ___ आशीर्वादं ददाति।”",
+      promptSa: "वधू-शब्दस्य चतुर्थी-एकवचनरूपेण वाक्यं पूरयत: गुरुः ___ आशीर्वादं ददाति।",
       options: ["वधूः", "वध्वै", "वध्वाः", "वध्वाम्"],
       correct: 1,
       explanation: "The bride is the recipient of the blessing, so चतुर्थी एकवचन is वध्वै."
@@ -444,6 +507,7 @@ const questionSets = {
     {
       topic: "धेनु · nominative plural",
       prompt: "Which nominative-plural form belongs to धेनु?",
+      promptSa: "धेनु-शब्दस्य प्रथमा-बहुवचनरूपं किम्?",
       options: ["धेन्वः", "धेनौ", "धेनूः", "धेनवः"],
       correct: 3,
       explanation: "The nominative plural form of धेनु is धेनवः."
@@ -451,6 +515,7 @@ const questionSets = {
     {
       topic: "द्रोणी · instrumental dual",
       prompt: "Complete: “उद्यानपालकौ ___ जलम् आनयताम्।”",
+      promptSa: "द्रोणी-शब्दस्य तृतीया-द्विवचनरूपेण वाक्यं पूरयत: उद्यानपालकौ ___ जलम् आनयताम्।",
       options: ["द्रोण्या", "द्रोणीषु", "द्रोणीभ्याम्", "द्रोणीभिः"],
       correct: 2,
       explanation: "The two gardeners receive the action in instrumental dual, which is द्रोणीभ्याम्."
@@ -458,6 +523,7 @@ const questionSets = {
     {
       topic: "क्तवतु · locative plural",
       prompt: "Choose the form for: “ग्रामे दीर्घकालम् निवस् ___ वृद्धेषु आदरः अस्ति।”",
+      promptSa: "ग्रामे दीर्घकालम् निवस् ___ वृद्धेषु आदरः अस्ति। रिक्तस्थाने उचितं क्तवतु-रूपं चिनुत।",
       options: ["निवसितवत्सु", "निवसितविद्भः", "निवसितवती", "निवसितवान्"],
       correct: 0,
       explanation: "वृद्धेषु is masculine locative plural, so निवसितवत्सु agrees with that case and number."
@@ -465,6 +531,7 @@ const questionSets = {
     {
       topic: "Root identification",
       prompt: "Which root gives the form पिबति?",
+      promptSa: "पिबति इति रूपं कस्मात् धातोः निष्पद्यते?",
       options: ["पिब्", "पा", "पठ्", "पी"],
       correct: 1,
       explanation: "पिबति comes from the verbal root पा, meaning “to drink.”"
@@ -472,6 +539,7 @@ const questionSets = {
     {
       topic: "उपसर्ग · अव",
       prompt: "Complete: “अहं संस्कृतम् ___।”",
+      promptSa: "वाक्यं पूरयत: अहं संस्कृतम् ___।",
       options: ["अवगच्छामि", "अवगच्छसि", "अवगच्छति", "अवचिनोमि"],
       correct: 0,
       explanation: "अव + गम् gives अवगच्छामि for the first-person singular subject अहम्."
@@ -479,6 +547,7 @@ const questionSets = {
     {
       topic: "उपसर्ग · अप",
       prompt: "Complete: “गुरुः शिष्यस्य अज्ञानम् ___।”",
+      promptSa: "वाक्यं पूरयत: गुरुः शिष्यस्य अज्ञानम् ___।",
       options: ["अपहरति", "अपहरतः", "उपहरति", "उपहरतः"],
       correct: 0,
       explanation: "अप + हृ gives अपहरति, “removes”; it agrees with the third-person singular गुरु."
@@ -486,6 +555,7 @@ const questionSets = {
     {
       topic: "प्रश्नवाचक · dual",
       prompt: "For the answer “तौ अश्वौ,” which question is correct?",
+      promptSa: "तौ अश्वौ इति उत्तरस्य कृते उचितं प्रश्नं चिनुत।",
       options: ["एते के?", "ते के?", "तौ के?", "तौ कौ?"],
       correct: 3,
       explanation: "अश्वौ is masculine or neuter dual; तौ कौ? is the matching dual interrogative."
@@ -864,6 +934,7 @@ const scoreCount = document.getElementById("score-count");
 const progressTrack = document.querySelector(".quiz-progress-track");
 const progressValue = document.getElementById("progress-value");
 const questionArea = document.getElementById("question-area");
+const finalQuizArea = document.getElementById("final-quiz-area");
 const topic = document.getElementById("question-topic");
 const prompt = document.getElementById("question-prompt");
 const instruction = document.getElementById("question-instruction");
@@ -878,8 +949,16 @@ let questionIndex = 0;
 let score = 0;
 let answered = false;
 let missedQuestions = [];
+let finalAnswers = [];
 
 function renderQuestion() {
+  if (activeQuiz === "final") {
+    renderFinalQuiz();
+    return;
+  }
+
+  questionArea.hidden = false;
+  finalQuizArea.hidden = true;
   const questions = questionSets[activeQuiz];
   questionIndex = Math.min(questionIndex, questions.length - 1);
   const question = questions[questionIndex];
@@ -906,6 +985,94 @@ function renderQuestion() {
     button.addEventListener("click", () => selectAnswer(optionIndex));
     optionsContainer.append(button);
   });
+}
+
+function renderFinalQuiz() {
+  const questions = questionSets.final;
+  finalAnswers = Array(questions.length).fill(null);
+  questionArea.hidden = true;
+  finalQuizArea.hidden = false;
+  questionCount.textContent = `Final review · ${questions.length} questions`;
+  finalQuizArea.replaceChildren();
+
+  const directions = document.createElement("p");
+  directions.className = "quiz-instruction";
+  directions.textContent = "Answer every question. Your mark and explanations will appear after you submit.";
+  const questionList = document.createElement("ol");
+  questionList.className = "final-question-list";
+
+  questions.forEach((question, questionIndex) => {
+    const item = document.createElement("li");
+    const fieldset = document.createElement("fieldset");
+    fieldset.className = "final-question";
+
+    const legend = document.createElement("legend");
+    const heading = document.createElement("span");
+    heading.className = "final-question-heading";
+    heading.textContent = `Question ${questionIndex + 1} · ${question.topic}`;
+    legend.append(heading);
+    fieldset.append(legend, createBilingualPrompt(question));
+
+    const options = document.createElement("div");
+    options.className = "final-options";
+    question.options.forEach((option, optionIndex) => {
+      const label = document.createElement("label");
+      label.className = "final-answer-option";
+      const input = document.createElement("input");
+      input.type = "radio";
+      input.name = `final-answer-${questionIndex}`;
+      input.value = String(optionIndex);
+      input.addEventListener("change", () => {
+        finalAnswers[questionIndex] = optionIndex;
+        updateFinalProgress();
+      });
+      const answer = document.createElement("span");
+      answer.textContent = option;
+      label.append(input, answer);
+      options.append(label);
+    });
+
+    fieldset.append(options);
+    item.append(fieldset);
+    questionList.append(item);
+  });
+
+  finalQuizArea.append(directions, questionList);
+  updateFinalProgress();
+}
+
+function createBilingualPrompt(question) {
+  const container = document.createElement("div");
+  container.className = "bilingual-prompt";
+  [
+    ["sa", "संस्कृतम्", question.promptSa],
+    ["en", "English", question.prompt]
+  ].forEach(([language, labelText, text]) => {
+    const paragraph = document.createElement("p");
+    paragraph.className = `bilingual-prompt-${language}`;
+    paragraph.lang = language;
+    const label = document.createElement("strong");
+    label.className = "bilingual-prompt-label";
+    label.textContent = labelText;
+    const content = document.createElement("span");
+    content.textContent = text;
+    paragraph.append(label, content);
+    container.append(paragraph);
+  });
+  return container;
+}
+
+function updateFinalProgress() {
+  const total = questionSetLength();
+  const answeredCount = finalAnswers.filter((answer) => answer !== null).length;
+  const percent = Math.round((answeredCount / total) * 100);
+  scoreCount.textContent = `${answeredCount} of ${total} answered`;
+  progressTrack.setAttribute("aria-valuenow", String(percent));
+  progressValue.style.width = `${percent}%`;
+  nextButton.disabled = answeredCount !== total;
+  nextButton.textContent = answeredCount === total
+    ? "Submit final quiz"
+    : `Answer all questions (${answeredCount}/${total})`;
 }
 
 function selectAnswer(selectedIndex) {
@@ -948,6 +1115,7 @@ function showResults() {
   const total = questionSetLength();
   const percent = Math.round((score / total) * 100);
   questionArea.hidden = true;
+  finalQuizArea.hidden = true;
   results.replaceChildren();
   const mark = document.createElement("span");
   mark.className = "result-mark";
@@ -958,12 +1126,62 @@ function showResults() {
   summary.className = "result-score";
   summary.textContent = `You scored ${score} out of ${total} (${percent}%).`;
   const encouragement = document.createElement("p");
-  encouragement.textContent = missedQuestions.length
-    ? "Review the questions below, then restart the quiz to try again."
-    : "Perfect score. You can restart for another round or switch quiz topics.";
+  encouragement.textContent = activeQuiz === "final"
+    ? "Review every question below to see your answer, the correct choice, and why."
+    : missedQuestions.length
+      ? "Review the questions below, then restart the quiz to try again."
+      : "Perfect score. You can restart for another round or switch quiz topics.";
   results.append(mark, heading, summary, encouragement);
 
-  if (missedQuestions.length) {
+  if (activeQuiz === "final") {
+    const review = document.createElement("ol");
+    review.className = "final-review-list";
+    questionSets.final.forEach((question, questionIndex) => {
+      const correct = finalAnswers[questionIndex] === question.correct;
+      const item = document.createElement("li");
+      item.className = `final-review-item ${correct ? "is-correct" : "is-incorrect"}`;
+
+      const title = document.createElement("h3");
+      title.textContent = `Question ${questionIndex + 1} · ${question.topic}`;
+      const bilingualPrompt = createBilingualPrompt(question);
+      bilingualPrompt.classList.add("final-review-bilingual-prompt");
+      const status = document.createElement("p");
+      status.className = "final-review-status";
+      status.textContent = correct ? "Correct" : "Incorrect";
+
+      const options = document.createElement("ul");
+      options.className = "final-review-options";
+      question.options.forEach((option, optionIndex) => {
+        const answer = document.createElement("li");
+        answer.className = "final-review-option";
+        if (optionIndex === question.correct) answer.classList.add("is-correct");
+        if (optionIndex === finalAnswers[questionIndex]) answer.classList.add("is-selected");
+
+        const answerText = document.createElement("span");
+        answerText.textContent = option;
+        answer.append(answerText);
+        if (optionIndex === question.correct) {
+          const correctMarker = document.createElement("strong");
+          correctMarker.textContent = "Correct answer";
+          answer.append(correctMarker);
+        }
+        if (optionIndex === finalAnswers[questionIndex]) {
+          const selectedMarker = document.createElement("span");
+          selectedMarker.className = "final-answer-marker";
+          selectedMarker.textContent = "Your answer";
+          answer.append(selectedMarker);
+        }
+        options.append(answer);
+      });
+
+      const explanation = document.createElement("p");
+      explanation.className = "final-review-explanation";
+      explanation.textContent = `Why: ${question.explanation}`;
+      item.append(title, bilingualPrompt, status, options, explanation);
+      review.append(item);
+    });
+    results.append(review);
+  } else if (missedQuestions.length) {
     const review = document.createElement("div");
     review.className = "missed-review";
     const reviewTitle = document.createElement("h3");
@@ -987,6 +1205,10 @@ function showResults() {
 }
 
 function advanceQuestion() {
+  if (activeQuiz === "final") {
+    submitFinalQuiz();
+    return;
+  }
   if (!answered) return;
   if (questionIndex === questionSetLength() - 1) {
     showResults();
@@ -996,12 +1218,22 @@ function advanceQuestion() {
   renderQuestion();
 }
 
+function submitFinalQuiz() {
+  if (finalAnswers.some((answer) => answer === null)) return;
+  score = finalAnswers.reduce(
+    (total, answer, index) => total + Number(answer === questionSets.final[index].correct),
+    0
+  );
+  showResults();
+}
+
 function setQuiz(quizName) {
   activeQuiz = quizName;
   questionIndex = 0;
   score = 0;
   answered = false;
   missedQuestions = [];
+  finalAnswers = [];
   tabs.forEach((tab) => {
     const selected = tab.dataset.quiz === quizName;
     tab.classList.toggle("active", selected);
@@ -1011,6 +1243,7 @@ function setQuiz(quizName) {
   panel.setAttribute("aria-labelledby", `tab-${quizName}`);
   results.hidden = true;
   questionArea.hidden = false;
+  finalQuizArea.hidden = true;
   renderQuestion();
 }
 

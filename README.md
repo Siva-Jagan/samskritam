@@ -10,7 +10,7 @@ A lightweight, responsive study site for Sanskrit grammar and Sandhi. It brings 
 - **Grammar reference (`grammar-reference.html`)** — Covers noun cases and declensions (including dual forms of गुरु and neuter अस्थि and वस्तु), present and imperative verbs, future ability constructions, upasargas, cvi forms, and example sentences.
 - **Week 1–12 cheatsheet (`cheatsheet.html`)** — A compact bilingual revision guide based on the Week 1 through 12 course notes, with a Tamil/English language switch and sections for grammar, verbs, cases, and Sandhi.
 - **Complete source PDF (`Week1-through-12-cheatsheet.pdf`)** — The original 33-page course cheat-sheet, available for download from the wiki page.
-- **Quizzes (`quizzes.html`)** — Three multiple-choice quizzes: 25 Sandhi questions, 25 Vibhakti questions, and a 70-question final review. Each question provides an explanation and progress feedback; finishing a quiz shows a score and review of missed answers.
+- **Quizzes (`quizzes.html`)** — Three multiple-choice quizzes: 25 Sandhi questions, 25 Vibhakti questions, and a 70-question final review. The topic quizzes provide instant feedback; the final review shows every question in Sanskrit and English and, after submission, gives a mark plus each selected answer, the correct choice, and an explanation.
 
 ## Interface and accessibility
 
@@ -28,13 +28,16 @@ A lightweight, responsive study site for Sanskrit grammar and Sandhi. It brings 
 
 ## Run locally
 
-The site has no build step or external dependencies. From the repository folder, start Python's built-in web server:
+The site has no build step or external dependencies. In Bash, change to the repository folder (the one containing `index.html`) and start Python's built-in web server:
 
-```powershell
-python -m http.server 8000
+```bash
+cd /path/to/samskritam
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [http://localhost:8000](http://localhost:8000) in a browser. Press **Ctrl+C** in the terminal to stop the server. Alternatively, open `index.html` directly, though some browser configurations work better when the site is served over HTTP.
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) or [http://127.0.0.1:8000/index.html](http://127.0.0.1:8000/index.html) in a browser. Keep the terminal running while you use the site; press **Ctrl+C** there to stop the server.
+
+If `python3` is not available in your Bash environment (for example, Git Bash on Windows), try `python -m http.server 8000 --bind 127.0.0.1` instead. If the page returns **404**, stop the server, change to the folder containing `index.html`, and start it again. If port 8000 is already in use, use another port, such as `8001`, and open `http://127.0.0.1:8001/`.
 
 ## Commit and push changes
 
